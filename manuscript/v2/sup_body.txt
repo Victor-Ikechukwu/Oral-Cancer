@@ -1,0 +1,79 @@
+TITLE|{{title}}
+**Supplementary Information**
+Sharaf Hani^1,*^ and <<Name of guide>>^1^
+^1^ <<Department>>, University of Mysore, Mysuru, India
+^*^ Corresponding author: <<name and e-mail to be confirmed>>
+# Supplementary Note 1. Choice of datasets
+We looked for public datasets that provide clinical photographs, histopathology images and metadata for the same patients. None of those we found does (Supplementary Table {T:data}). We therefore analysed the two openly licensed datasets that pair one image modality with patient metadata, and kept them separate.
+TABLE|data|data|Public oral lesion datasets considered.|Contents are taken from the publications cited and from the dataset records. OPMD, oral potentially malignant disorder; OSCC, oral squamous cell carcinoma.
+# Supplementary Note 2. Construction of the SMART-OM cohort
+Supplementary Table {T:flow} gives the number of photographs removed at each step. The five patients who could not be linked had identification numbers that matched either no metadata row or more than one. Twelve patients had at least one photograph that had been placed in two class folders. They stay in the main analysis with the more severe label and are removed in a sensitivity analysis.
+TABLE|flow|flow|Selection of photographs for Study A.|The final cohort contains 325 patients. The photographs comprise {{flow.normal}} labelled normal, {{flow.variation}} labelled variation from normal and {{flow.opmd}} labelled OPMD.
+Supplementary Table {T:cohort} describes the two cohorts.
+TABLE|cohort|cohort|Characteristics of the two cohorts.|Values are number/number recorded (%) unless stated. Study A counts patients and Study B counts lesions. A dash means that the variable was not recorded in that form. OPMD, oral potentially malignant disorder; OSCC, oral squamous cell carcinoma; s.d., standard deviation.
+# Supplementary Note 3. Metadata and diagnosis
+Supplementary Tables {T:orA} and {T:orB} give the univariable association of each metadata variable with the diagnosis. These values describe the cohorts and are not causal estimates. In SMART-OM the association with habits is very strong. Examiners may have known the patient's habits when they made the clinical diagnosis, which would favour any model that uses metadata.
+TABLE|or_A|orA|Metadata variables in Study A by diagnosis (positive: OPMD, 64 patients; negative: no OPMD, 261 patients).|Values are number/number recorded (%) or mean ± standard deviation. Odds ratios use a correction of 0.5 per cell. P values are two-sided, from Fisher's exact test or the Mann-Whitney U test, and are not adjusted for multiple testing.
+TABLE|or_B|orB|Metadata variables in Study B by diagnosis (positive: OSCC, 29 lesions; negative: leukoplakia, 48 lesions).|Notes as for Supplementary Table {T:orA}. Lesions from the same patient are treated as independent here. Lesion site and size belong to tier 2 and were not used in the primary analysis.
+# Supplementary Note 4. Training settings
+Supplementary Table {T:hyper} lists the settings. All were fixed before training except the encoder and the number of epochs, which were chosen by inner cross-validation.
+TABLE|hyper|hyper|Settings of the image and fusion networks.|PCA, principal component analysis.
+TABLE|ep_A|epA|Number of training epochs chosen in the 25 outer folds of Study A.|Counts of outer folds.
+TABLE|ep_B|epB|Number of training epochs chosen in the 50 outer folds of Study B.|Counts of outer folds.
+# Supplementary Note 5. Additional results for Study A
+Supplementary Table {T:resA} gives the full results of Study A, and Supplementary Fig. {F:diff} shows the main differences of all studies.
+TABLE|res_A|resA|Performance in Study A: OPMD against no OPMD from photographs and metadata (325 patients, 64 with OPMD).|AUROC, area under the receiver operating characteristic curve; AUPRC, area under the precision-recall curve (prevalence 0.197); CI, confidence interval from 2000 bootstrap samples of patients. Within-site AUROC compares only patients recruited at the same type of site. Sensitivity and specificity use a threshold set on training data for 90% sensitivity. Brier score and calibration slope were computed after recalibration.
+FIG|fig4_differences|12.5|diff|Differences in AUROC for the main comparisons. Points are differences and bars are 95% confidence intervals from 2000 paired bootstrap samples. Values to the right of zero favour fusion (Studies A and B) or the shared model (Study C). The image model was the best single modality in every fusion comparison. Study A, 325 patients (313, 316 and 307 in the three sensitivity analyses, in the order shown); Study B, 77 lesions.
+Supplementary Table {T:cmpA} gives all prespecified comparisons, and Supplementary Table {T:encA} shows the AUROC of each encoder used alone. In every case the fusion networks used the same encoder as the image model with which they are compared.
+TABLE|cmp_A|cmpA|Pairwise differences in AUROC, Study A.|P values are two-sided, from 2000 paired bootstrap samples of patients (n = 325, alpha = 0.05). Holm P adjusts the three secondary fusion methods. The gated fusion comparison is the primary test and is not adjusted. CI, confidence interval.
+TABLE|enc_A|encA|AUROC by image encoder, Study A.|Each value uses one encoder in all folds. The last column gives the number of outer folds in which inner cross-validation chose that encoder.
+Class weighting shifts predicted probabilities away from observed risk. Supplementary Table {T:calA} shows calibration before and after recalibration. It also gives the AUROC of single repeats. These are lower than the AUROC reported in the main text, which uses predictions averaged over repeats, because averaging reduces noise.
+TABLE|cal_A|calA|Calibration and variation between repeats, Study A.|ECE, expected calibration error in ten equal-sized groups. The slope is given after recalibration, and its ideal value is 1.
+TABLE|image|image|Image-level analyses of SMART-OM.|Logistic regression on 64 principal components of BiomedCLIP features. Confidence intervals come from bootstrap samples of patients. Variation from normal is a separate class in SMART-OM and is not a disorder.
+The attention weights of the gated model, computed on held-out patients, were highest for the buccal mucosa (Supplementary Fig. {F:att}). The two buccal views together received {{att.buccal.opmd}} of the attention in patients with OPMD and {{att.buccal.other}} in the others. Attention shows which photographs the model used. It does not show that the model located the lesion.
+FIG|figS2_attention|11.5|att|Mean attention weight by anatomical view in held-out patients, Study A. The weights of one patient sum to one. OPMD, 64 patients; no OPMD, 261 patients.
+# Supplementary Note 6. Additional results for Study B
+TABLE|res_B|resB|Performance in Study B: OSCC against leukoplakia from histopathology and metadata (77 lesions, 29 with OSCC).|Abbreviations as in Supplementary Table {T:resA}. Confidence intervals come from 2000 bootstrap samples of patient groups. The prevalence of OSCC was 0.377.
+TABLE|cmp_B|cmpB|Pairwise differences in AUROC, Study B.|Notes as for Supplementary Table {T:cmpA}, with bootstrap samples of patient groups (77 lesions in 62 groups). The DeLong test ignores the grouping of lesions within patients.
+TABLE|enc_B|encB|AUROC by image encoder, Study B.|Notes as for Supplementary Table {T:encA}.
+TABLE|cal_B|calB|Calibration and variation between repeats, Study B.|Notes as for Supplementary Table {T:calA}.
+## Lesion site and size as extra metadata
+Supplementary Table {T:resT} repeats Study B with lesion site and size added to the metadata (tier 2), and Supplementary Table {T:cmpT} gives the comparisons.
+TABLE|res_B_tier2|resT|Performance in Study B with tier 2 metadata.|Notes as for Supplementary Table {T:resB}.
+TABLE|cmp_B_tier2|cmpT|Pairwise differences in AUROC, Study B with tier 2 metadata.|Notes as for Supplementary Table {T:cmpB}.
+## Three risk levels
+We also graded each lesion into three ordered levels: leukoplakia without dysplasia (18 lesions), leukoplakia with dysplasia (30) and OSCC (29). Supplementary Table {T:risk} gives the results and Supplementary Fig. {F:risk} the predicted classes.
+TABLE|risk|risk|Classification into three risk levels, Study B.|Macro AUROC is the mean of the three one-against-rest values shown beside it. Weighted kappa uses quadratic weights. CI, confidence interval.
+FIG|figS3_risk|15.5|risk|Predicted against true risk level, Study B. **a,** Image only. **b,** Metadata only (logistic regression). **c,** Gated fusion. Cells show the number of lesions, and shading shows the proportion of each true class.
+# Supplementary Note 7. Additional results for Study C
+Supplementary Table {T:joint} and Supplementary Fig. {F:miss} give the results with both inputs and with one input removed at prediction time.
+TABLE|joint|joint|Shared and separate models, with both or one of the two inputs available.|Values are held-out AUROC averaged over five repeats, with 95% confidence intervals from 2000 bootstrap samples. Metadata were limited to age group, sex, tobacco and alcohol, so these values are not directly comparable with those of Studies A and B.
+FIG|figS1_missing|15.5|miss|Effect of a missing input on the separate models of Study C. **a,** SMART-OM. **b,** NDB-UFES. Bars are 95% confidence intervals. The dashed line marks chance performance.
+# Supplementary Note 8. Sensitivity analyses of Study A
+TABLE|sens|sens|Gated fusion against the best single modality in subsets of Study A.|Models were trained again from the start in each subset. Differences are gated fusion minus the best single modality. P values are two-sided, from 2000 paired bootstrap samples, and are not adjusted.
+# Supplementary Note 9. Changes to the analysis plan
+TABLE|dev|dev|Differences between the analysis plan and the analyses performed.|All other analyses were performed as planned.
+# Supplementary Note 10. Post hoc ablations
+The analyses in Supplementary Notes 10 to 13 were planned after the results of Studies A to C were known. They are exploratory and P values are unadjusted unless stated. The reported model is the one in the main text. "Unchanged model, trained again" repeats it with the same settings and shows the variation caused by computation alone. The metadata networks used the epochs chosen by inner cross-validation for each variant. An AUROC below 0.5 can occur in cross-validation when the inputs carry almost no information, because each test fold then differs from its training set in the opposite direction, and it should not be read as an inverse effect.
+FIG|v2_figS_encoders|15.5|enc|Performance by image encoder. **a,** Study A (325 patients). **b,** Study B (77 lesions). Points are AUROC with one encoder in all folds and bars are 95% confidence intervals from 2000 bootstrap samples.
+TABLE|abl_A|ablA|Ablation of the models of Study A.|Differences are variant minus reported model. CI, confidence interval from 2000 paired bootstrap samples of patients. P values are two-sided and unadjusted. The average of six encoders is the mean of the predictions made with each encoder.
+TABLE|abl_B|ablB|Ablation of the models of Study B.|Notes as for Supplementary Table {T:ablA}, with bootstrap samples of patient groups.
+TABLE|abl_B_tier2|ablT|Metadata groups in Study B when lesion site and size are included.|Notes as for Supplementary Table {T:ablA}. The reported model is the tier 2 model of Supplementary Table {T:resT}.
+# Supplementary Note 11. Post hoc comparison with published fusion methods
+MetaBlock was trained more than once. Our first version left out the normalisation that the original applies to both metadata maps, and gave an AUROC of {{MB.A.superseded}} in Study A and {{MB.B.superseded}} in Study B. The corrected version is the one reported ({{MB.A.published}} and {{MB.B.published}}). As a check of the code, we then trained it once more with the factor on the image features starting at 1 instead of 0, which gave {{MB.A.diagnostic}} and {{MB.B.diagnostic}}. The value in Study B rose but stayed far below the other methods. The likely reason is that every image feature must pass through a factor and a shift computed from the metadata, which were hardly informative and easy to overfit with 77 lesions.
+TABLE|pub_A|pubA|Published fusion methods against the models of this study, Study A.|Holm P adjusts for the four methods within the study and the comparator. CI, confidence interval from 2000 paired bootstrap samples of patients.
+TABLE|pub_B|pubB|Published fusion methods against the models of this study, Study B.|Notes as for Supplementary Table {T:pubA}, with bootstrap samples of patient groups.
+# Supplementary Note 12. Post hoc checks of the explanation maps
+TABLE|xai|xai|Quantitative checks of Grad-CAM and LIME.|Values are means (95% confidence interval) over 128 patients in Study A and 77 lesions in Study B. The LIME values with randomised weights and with repeated sampling come from a random subset of 40 cases per study. Deletion and insertion are the mean predicted probability along the curve. Correlations are Spearman coefficients. Grad-CAM with a randomised encoder was often zero everywhere, which leaves no correlation to compute, so that row uses 18 patients and 49 lesions.
+TABLE|loc|loc|Overlap of the maps with the lesion outlines of SMART-OM ({{E.loc.n}} OPMD photographs of {{E.loc.patients}} patients).|Only positive values of a map are counted. Confidence intervals come from bootstrap samples of patients. The peak of a Grad-CAM map is the centre of the strongest cell of the 7 by 7 map, and the row below gives the share of that cell inside the outline. Our first calculation used the first highest pixel of the enlarged map, which lies on the image edge when the strongest cell is at the border, and gave {{E.loc.cam_hit_pixel}} (95% CI {{E.loc.cam_hit_pixel.ci}}). The peak of a LIME map is its highest superpixel, and the value is the share of that superpixel inside the outline.
+FIG|v2_figS_localisation|15.5|loc|Maps on OPMD photographs with lesion outlines. Photographs were chosen by rank of the share of the Grad-CAM map that falls inside the outline (green), from the highest to the lowest. Brighter colours mark regions that raised the predicted probability of OPMD. Photographs are from SMART-OM, reproduced under the CC BY 4.0 licence.
+FIG|v2_figS_maps_median|16|mapsmed|Explanations of the cases with the median prediction within each outcome. **a,** Study A. **b,** Study B. Layout as in Fig. {F:maps} of the main text. Images are from SMART-OM and NDB-UFES, reproduced under the CC BY 4.0 licence.
+# Supplementary Note 13. Post hoc importance of metadata
+Permuting a variable gives the model wrong information about a patient, whereas training without it lets the model rely on the other inputs. The two can therefore differ, as they do for habits (Supplementary Tables {T:ablA} and {T:impA}).
+TABLE|imp_A|impA|Importance of the inputs of the gated model, Study A.|Shapley values are averaged over the held-out predictions of 325 patients. The fall in AUROC is the mean of 50 permutations.
+TABLE|imp_B|impB|Importance of the inputs of the gated model, Study B.|Notes as for Supplementary Table {T:impA}, for 77 lesions.
+# Supplementary Note 14. Original sources of methods
+The main reference list contains publications from 2022 onwards. Supplementary Table {T:orig} credits the original publications of established methods, most of which are older.
+TABLE|orig|orig|Original sources of the methods used.|References are to the list below.
+# Supplementary References
+REFERENCES

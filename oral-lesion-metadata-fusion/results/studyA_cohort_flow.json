@@ -1,0 +1,26 @@
+{
+ "images_released": 2469,
+ "excluded_no_patient_id": 20,
+ "excluded_no_patient_id_by_class": {
+  "3": 20
+ },
+ "excluded_unlinked_patients": [
+  "5W",
+  "12W",
+  "13W",
+  "257",
+  "11W"
+ ],
+ "excluded_unlinked_images": 33,
+ "duplicate_files_removed": 27,
+ "images_with_conflicting_labels": 27,
+ "near_duplicates_removed": 1,
+ "images_final": 2388,
+ "patients_final": 325,
+ "patients_opmd": 64,
+ "image_classes": {
+  "0": 2094,
+  "1": 173,
+  "2": 121
+ }
+}

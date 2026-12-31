@@ -1,0 +1,51 @@
+TITLE|{{title}}
+**Supplementary Information**
+Sharaf Hani^1,*^ and <<Name of guide>>^1^
+^1^ <<Department>>, University of Mysore, Mysuru, India
+^*^ Corresponding author: <<name and e-mail to be confirmed>>
+# Supplementary Note 1. Choice of datasets
+We looked for public datasets that provide clinical photographs, histopathology images and metadata for the same patients. None of those we found does (Supplementary Table {T:data}). We therefore analysed the two openly licensed datasets that pair one image modality with patient metadata, and kept them separate.
+TABLE|data|data|Public oral lesion datasets considered.|Contents are taken from the publications cited and from the dataset records. OPMD, oral potentially malignant disorder; OSCC, oral squamous cell carcinoma.
+# Supplementary Note 2. Construction of the SMART-OM cohort
+Supplementary Table {T:flow} gives the number of photographs removed at each step. The five patients who could not be linked had identification numbers that matched either no metadata row or more than one. Twelve patients had at least one photograph that had been placed in two class folders. They stay in the main analysis with the more severe label and are removed in a sensitivity analysis.
+TABLE|flow|flow|Selection of photographs for Study A.|The final cohort contains 325 patients. The photographs comprise {{flow.normal}} labelled normal, {{flow.variation}} labelled variation from normal and {{flow.opmd}} labelled OPMD.
+# Supplementary Note 3. Metadata and diagnosis
+Supplementary Tables {T:orA} and {T:orB} give the univariable association of each metadata variable with the diagnosis. These values describe the cohorts and are not causal estimates. In SMART-OM the association with habits is very strong. Examiners may have known the patient's habits when they made the clinical diagnosis, which would favour any model that uses metadata.
+TABLE|or_A|orA|Metadata variables in Study A by diagnosis (positive: OPMD, 64 patients; negative: no OPMD, 261 patients).|Values are number/number recorded (%) or mean ± standard deviation. Odds ratios use a correction of 0.5 per cell. P values are two-sided, from Fisher's exact test or the Mann-Whitney U test, and are not adjusted for multiple testing.
+TABLE|or_B|orB|Metadata variables in Study B by diagnosis (positive: OSCC, 29 lesions; negative: leukoplakia, 48 lesions).|Notes as for Supplementary Table {T:orA}. Lesions from the same patient are treated as independent here. Lesion site and size belong to tier 2 and were not used in the primary analysis.
+# Supplementary Note 4. Training settings
+Supplementary Table {T:hyper} lists the settings. All were fixed before training except the encoder and the number of epochs, which were chosen by inner cross-validation.
+TABLE|hyper|hyper|Settings of the image and fusion networks.|PCA, principal component analysis.
+TABLE|ep_A|epA|Number of training epochs chosen in the 25 outer folds of Study A.|Counts of outer folds.
+TABLE|ep_B|epB|Number of training epochs chosen in the 50 outer folds of Study B.|Counts of outer folds.
+# Supplementary Note 5. Additional results for Study A
+Supplementary Table {T:cmpA} gives all prespecified comparisons, and Supplementary Table {T:encA} shows the AUROC of each encoder used alone. In every case the fusion networks used the same encoder as the image model with which they are compared.
+TABLE|cmp_A|cmpA|Pairwise differences in AUROC, Study A.|P values are two-sided, from 2000 paired bootstrap samples of patients (n = 325, alpha = 0.05). Holm P adjusts the three secondary fusion methods. The gated fusion comparison is the primary test and is not adjusted. CI, confidence interval.
+TABLE|enc_A|encA|AUROC by image encoder, Study A.|Each value uses one encoder in all folds. The last column gives the number of outer folds in which inner cross-validation chose that encoder.
+Class weighting shifts predicted probabilities away from observed risk. Supplementary Table {T:calA} shows calibration before and after recalibration. It also gives the AUROC of single repeats. These are lower than the AUROC reported in the main text, which uses predictions averaged over repeats, because averaging reduces noise.
+TABLE|cal_A|calA|Calibration and variation between repeats, Study A.|ECE, expected calibration error in ten equal-sized groups. The slope is given after recalibration, and its ideal value is 1.
+TABLE|image|image|Image-level analyses of SMART-OM.|Logistic regression on 64 principal components of BiomedCLIP features. Confidence intervals come from bootstrap samples of patients. Variation from normal is a separate class in SMART-OM and is not a disorder.
+The attention weights of the gated model, computed on held-out patients, were highest for the buccal mucosa (Supplementary Fig. {F:att}). The two buccal views together received {{att.buccal.opmd}} of the attention in patients with OPMD and {{att.buccal.other}} in the others. Attention shows which photographs the model used. It does not show that the model located the lesion.
+FIG|figS2_attention|11.5|att|Mean attention weight by anatomical view in held-out patients, Study A. The weights of one patient sum to one. OPMD, 64 patients; no OPMD, 261 patients.
+# Supplementary Note 6. Additional results for Study B
+TABLE|cmp_B|cmpB|Pairwise differences in AUROC, Study B.|Notes as for Supplementary Table {T:cmpA}, with bootstrap samples of patient groups (77 lesions in 62 groups). The DeLong test ignores the grouping of lesions within patients.
+TABLE|enc_B|encB|AUROC by image encoder, Study B.|Notes as for Supplementary Table {T:encA}.
+TABLE|cal_B|calB|Calibration and variation between repeats, Study B.|Notes as for Supplementary Table {T:calA}.
+## Lesion site and size as extra metadata
+Supplementary Table {T:resT} repeats Study B with lesion site and size added to the metadata (tier 2), and Supplementary Table {T:cmpT} gives the comparisons.
+TABLE|res_B_tier2|resT|Performance in Study B with tier 2 metadata.|Notes as for Table {T:resB} of the main text.
+TABLE|cmp_B_tier2|cmpT|Pairwise differences in AUROC, Study B with tier 2 metadata.|Notes as for Supplementary Table {T:cmpB}.
+## Three risk levels
+We also graded each lesion into three ordered levels: leukoplakia without dysplasia (18 lesions), leukoplakia with dysplasia (30) and OSCC (29). Supplementary Table {T:risk} gives the results and Supplementary Fig. {F:risk} the predicted classes.
+TABLE|risk|risk|Classification into three risk levels, Study B.|Macro AUROC is the mean of the three one-against-rest values shown beside it. Weighted kappa uses quadratic weights. CI, confidence interval.
+FIG|figS3_risk|15.5|risk|Predicted against true risk level, Study B. **a,** Image only. **b,** Metadata only (logistic regression). **c,** Gated fusion. Cells show the number of lesions, and shading shows the proportion of each true class.
+# Supplementary Note 7. Additional results for Study C
+Supplementary Table {T:joint} and Supplementary Fig. {F:miss} give the results with both inputs and with one input removed at prediction time.
+TABLE|joint|joint|Shared and separate models, with both or one of the two inputs available.|Values are held-out AUROC averaged over five repeats, with 95% confidence intervals from 2000 bootstrap samples. Metadata were limited to age group, sex, tobacco and alcohol, so these values are not directly comparable with those of Studies A and B.
+FIG|figS1_missing|15.5|miss|Effect of a missing input on the separate models of Study C. **a,** SMART-OM. **b,** NDB-UFES. Bars are 95% confidence intervals. The dashed line marks chance performance.
+# Supplementary Note 8. Sensitivity analyses of Study A
+TABLE|sens|sens|Gated fusion against the best single modality in subsets of Study A.|Models were trained again from the start in each subset. Differences are gated fusion minus the best single modality. P values are two-sided, from 2000 paired bootstrap samples, and are not adjusted.
+# Supplementary Note 9. Changes to the analysis plan
+TABLE|dev|dev|Differences between the analysis plan and the analyses performed.|All other analyses were performed as planned.
+# Supplementary References
+REFERENCES

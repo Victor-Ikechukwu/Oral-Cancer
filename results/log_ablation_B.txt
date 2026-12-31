@@ -1,0 +1,29 @@
+{'demographics': ['age_group', 'male', 'skin_white', 'skin_black', 'skin_brown', 'skin_missing'], 'habits': ['tobacco', 'alcohol', 'sun', 'habits_missing']}
+B image|rerun AUROC 0.9404 218 s
+B image|mean pooling AUROC 0.9353 77 s
+B image|max pooling AUROC 0.9325 85 s
+B image|PCA 16 AUROC 0.9116 118 s
+B image|PCA 32 AUROC 0.9282 207 s
+B image|PCA 128 AUROC 0.9504 194 s
+B image|tiles only AUROC 0.949 85 s
+B image|whole field only AUROC 0.9224 77 s
+B gated|rerun AUROC 0.9318 85 s
+B gated|mean pooling AUROC 0.9188 37 s
+B gated|max pooling AUROC 0.9116 52 s
+B gated|PCA 16 AUROC 0.8894 71 s
+B gated|PCA 32 AUROC 0.9167 75 s
+B gated|PCA 128 AUROC 0.9339 119 s
+B gated|tiles only AUROC 0.9411 86 s
+B gated|whole field only AUROC 0.9088 78 s
+B published|metablock AUROC 0.6487 114 s
+B published|metanet AUROC 0.9346 75 s
+B published|daft AUROC 0.921 130 s
+B published|pathomic AUROC 0.9361 84 s
+B gated|only demographics AUROC 0.9382 1144 s
+B gated|without demographics AUROC 0.9353 51 s
+B meta|only demographics AUROC 0.6121 22 s
+B gated|only habits AUROC 0.9353 51 s
+B gated|without habits AUROC 0.9382 51 s
+B meta|only habits AUROC 0.38 22 s
+{'demographics': ['age_group', 'male', 'skin_white', 'skin_black', 'skin_brown', 'skin_missing'], 'habits': ['tobacco', 'alcohol', 'sun', 'habits_missing']}
+B published|metablock AUROC 0.6078 102 s

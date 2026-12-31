@@ -1,0 +1,7 @@
+convnext 354 s
+swinv2 681 s
+effnetv2 1013 s
+resnet50 1353 s
+densenet121 1678 s
+biomedclip 2017 s
+B_3class finished 2032 s {'effnetv2': 1, 'convnext': 5, 'swinv2': 4, 'biomedclip': 40}

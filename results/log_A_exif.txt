@@ -1,0 +1,7 @@
+convnext 71 s
+swinv2 156 s
+effnetv2 231 s
+resnet50 310 s
+densenet121 385 s
+biomedclip 460 s
+A_exif finished 465 s {'densenet121': 6, 'convnext': 5, 'swinv2': 2, 'biomedclip': 10, 'effnetv2': 2}

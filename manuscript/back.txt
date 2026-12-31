@@ -1,0 +1,12 @@
+# Data availability
+The datasets analysed in this study are public. SMART-OM is available from Figshare [@dsA] and NDB-UFES from Mendeley Data [@dsB], both under the CC BY 4.0 licence. The analysis code, the analysis plan, the held-out predictions and the results files behind every reported number are available at <<repository link and DOI to be added by the authors>>.
+# References
+REFERENCES
+# Acknowledgements
+We thank the creators of SMART-OM and NDB-UFES for making their data public. <<Funding statement to be added by the authors, or: This research received no specific funding>>.
+# Author contributions
+<<To be completed by the authors. For example: S.H. conceived the study, carried out the analyses and wrote the manuscript. The guide (initials) supervised the work. Both authors reviewed the manuscript>>.
+# Additional information
+**Competing interests**
+<<Authors to confirm: The authors declare no competing interests>>.
+**Supplementary information** accompanies this paper.

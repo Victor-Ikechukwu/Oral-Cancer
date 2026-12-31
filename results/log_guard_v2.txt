@@ -1,0 +1,165 @@
+08:07:30 temp 69 max since last 69 paused total 0 s of 61
+08:08:30 temp 74 max since last 75 paused total 0 s of 121
+08:09:30 temp 77 max since last 81 paused total 0 s of 182
+08:10:31 temp 83 max since last 83 paused total 0 s of 242
+08:11:31 temp 88 max since last 88 paused total 0 s of 302
+08:12:31 temp 84 max since last 90 paused total 7 s of 362
+08:13:33 temp 87 max since last 90 paused total 25 s of 424
+08:14:33 temp 89 max since last 90 paused total 33 s of 484
+08:15:33 temp 84 max since last 90 paused total 45 s of 544
+08:16:34 temp 88 max since last 90 paused total 63 s of 605
+08:17:34 temp 87 max since last 90 paused total 82 s of 665
+08:18:34 temp 85 max since last 90 paused total 89 s of 725
+08:19:35 temp 89 max since last 90 paused total 109 s of 786
+08:20:35 temp 84 max since last 90 paused total 121 s of 846
+08:21:36 temp 89 max since last 90 paused total 130 s of 907
+08:22:36 temp 89 max since last 90 paused total 150 s of 967
+08:23:36 temp 88 max since last 90 paused total 171 s of 1027
+08:24:37 temp 86 max since last 90 paused total 191 s of 1088
+08:25:37 temp 86 max since last 90 paused total 211 s of 1148
+08:26:38 temp 89 max since last 90 paused total 232 s of 1209
+08:27:39 temp 85 max since last 90 paused total 252 s of 1270
+08:28:40 temp 85 max since last 90 paused total 272 s of 1331
+08:29:40 temp 87 max since last 87 paused total 283 s of 1391
+08:30:40 temp 89 max since last 90 paused total 291 s of 1451
+08:31:41 temp 86 max since last 90 paused total 310 s of 1512
+08:32:41 temp 84 max since last 90 paused total 310 s of 1573
+08:33:42 temp 89 max since last 90 paused total 329 s of 1633
+08:34:42 temp 82 max since last 90 paused total 349 s of 1693
+08:35:43 temp 86 max since last 90 paused total 357 s of 1754
+08:36:44 temp 87 max since last 90 paused total 364 s of 1815
+08:37:44 temp 77 max since last 89 paused total 364 s of 1875
+08:38:45 temp 87 max since last 90 paused total 372 s of 1936
+08:39:46 temp 88 max since last 88 paused total 372 s of 1997
+08:40:47 temp 85 max since last 90 paused total 380 s of 2058
+08:41:48 temp 85 max since last 90 paused total 399 s of 2119
+08:42:48 temp 86 max since last 90 paused total 399 s of 2179
+08:43:48 temp 89 max since last 90 paused total 419 s of 2240
+08:44:49 temp 89 max since last 90 paused total 438 s of 2300
+08:45:50 temp 88 max since last 90 paused total 457 s of 2361
+08:46:51 temp 87 max since last 90 paused total 476 s of 2422
+08:47:51 temp 82 max since last 90 paused total 497 s of 2482
+08:48:52 temp 85 max since last 90 paused total 506 s of 2543
+Traceback (most recent call last):
+  File "D:\Project BackUp\2024-25-2026-PHD\2026-SHARAF-Oral Cancer\objective1\code\gpu_guard.py", line 19, in <module>
+    t = temp(); top = max(top, t)
+        ^^^^^^
+  File "D:\Project BackUp\2024-25-2026-PHD\2026-SHARAF-Oral Cancer\objective1\code\gpu_guard.py", line 4, in <lambda>
+    temp = lambda: int(subprocess.run(['nvidia-smi', '--query-gpu=temperature.gpu', '--format=csv,noheader'], capture_output=True, text=True, timeout=20).stdout.strip())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Victor-PhD\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Victor-PhD\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Victor-PhD\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 1630, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['nvidia-smi', '--query-gpu=temperature.gpu', '--format=csv,noheader']' timed out after 20 seconds
+09:08:42 temp 72 max since last 72 paused total 0 s of 60
+09:09:42 temp 77 max since last 77 paused total 0 s of 121
+09:10:43 temp 79 max since last 79 paused total 0 s of 181
+09:11:43 temp 73 max since last 76 paused total 0 s of 242
+09:12:44 temp 79 max since last 79 paused total 0 s of 302
+09:13:44 temp 81 max since last 82 paused total 0 s of 363
+09:14:45 temp 83 max since last 83 paused total 0 s of 423
+09:15:45 temp 84 max since last 85 paused total 0 s of 484
+09:16:46 temp 88 max since last 88 paused total 0 s of 545
+09:17:46 temp 89 max since last 89 paused total 0 s of 605
+09:18:47 temp 77 max since last 89 paused total 0 s of 666
+09:19:48 temp 72 max since last 77 paused total 0 s of 726
+09:20:48 temp 75 max since last 75 paused total 0 s of 786
+09:21:49 temp 73 max since last 82 paused total 0 s of 847
+09:22:50 temp 78 max since last 78 paused total 0 s of 908
+09:23:51 temp 85 max since last 85 paused total 0 s of 969
+09:24:52 temp 85 max since last 86 paused total 0 s of 1031
+09:25:52 temp 86 max since last 86 paused total 0 s of 1091
+09:26:53 temp 87 max since last 87 paused total 0 s of 1152
+09:27:53 temp 88 max since last 89 paused total 0 s of 1212
+09:28:54 temp 86 max since last 88 paused total 0 s of 1273
+09:29:54 temp 85 max since last 87 paused total 0 s of 1333
+09:30:55 temp 84 max since last 86 paused total 0 s of 1393
+09:31:55 temp 84 max since last 84 paused total 0 s of 1453
+09:32:55 temp 84 max since last 84 paused total 0 s of 1514
+09:33:55 temp 85 max since last 85 paused total 0 s of 1574
+09:34:56 temp 85 max since last 85 paused total 0 s of 1634
+09:35:57 temp 86 max since last 86 paused total 0 s of 1695
+09:36:57 temp 86 max since last 86 paused total 0 s of 1756
+09:37:58 temp 87 max since last 87 paused total 0 s of 1817
+09:38:59 temp 87 max since last 87 paused total 0 s of 1877
+09:39:59 temp 88 max since last 88 paused total 0 s of 1938
+09:41:00 temp 87 max since last 89 paused total 0 s of 1998
+09:42:01 temp 88 max since last 88 paused total 0 s of 2059
+09:43:01 temp 88 max since last 88 paused total 0 s of 2120
+09:44:02 temp 87 max since last 88 paused total 0 s of 2181
+09:45:03 temp 87 max since last 87 paused total 0 s of 2242
+09:46:03 temp 86 max since last 87 paused total 0 s of 2302
+09:47:04 temp 86 max since last 87 paused total 0 s of 2362
+09:48:04 temp 87 max since last 87 paused total 0 s of 2423
+09:49:05 temp 86 max since last 87 paused total 0 s of 2483
+09:50:05 temp 87 max since last 87 paused total 0 s of 2544
+09:51:06 temp 85 max since last 87 paused total 0 s of 2604
+09:52:06 temp 84 max since last 85 paused total 0 s of 2664
+09:53:06 temp 84 max since last 84 paused total 0 s of 2725
+09:54:06 temp 83 max since last 84 paused total 0 s of 2785
+09:55:07 temp 84 max since last 84 paused total 0 s of 2845
+09:56:07 temp 85 max since last 85 paused total 0 s of 2906
+09:57:08 temp 85 max since last 86 paused total 0 s of 2966
+09:58:08 temp 86 max since last 86 paused total 0 s of 3027
+09:59:09 temp 86 max since last 86 paused total 0 s of 3087
+10:00:10 temp 86 max since last 87 paused total 0 s of 3149
+10:01:10 temp 85 max since last 87 paused total 0 s of 3209
+10:02:11 temp 84 max since last 85 paused total 0 s of 3269
+10:03:11 temp 85 max since last 86 paused total 0 s of 3330
+10:04:12 temp 85 max since last 86 paused total 0 s of 3390
+10:05:13 temp 86 max since last 86 paused total 0 s of 3451
+10:06:13 temp 84 max since last 86 paused total 0 s of 3511
+10:07:13 temp 84 max since last 84 paused total 0 s of 3572
+10:08:13 temp 83 max since last 84 paused total 0 s of 3632
+10:09:13 temp 83 max since last 84 paused total 0 s of 3692
+10:10:14 temp 84 max since last 84 paused total 0 s of 3752
+10:11:14 temp 83 max since last 84 paused total 0 s of 3813
+10:12:15 temp 83 max since last 83 paused total 0 s of 3873
+10:13:15 temp 83 max since last 83 paused total 0 s of 3933
+10:14:15 temp 83 max since last 83 paused total 0 s of 3994
+10:15:15 temp 83 max since last 83 paused total 0 s of 4054
+10:16:15 temp 83 max since last 83 paused total 0 s of 4114
+10:17:16 temp 82 max since last 83 paused total 0 s of 4174
+10:18:16 temp 82 max since last 83 paused total 0 s of 4234
+10:19:17 temp 82 max since last 83 paused total 0 s of 4295
+10:20:17 temp 69 max since last 82 paused total 0 s of 4356
+10:21:18 temp 78 max since last 79 paused total 0 s of 4417
+10:22:18 temp 80 max since last 80 paused total 0 s of 4477
+10:23:19 temp 81 max since last 81 paused total 0 s of 4537
+10:24:19 temp 81 max since last 81 paused total 0 s of 4597
+10:25:19 temp 82 max since last 82 paused total 0 s of 4658
+10:26:19 temp 83 max since last 84 paused total 0 s of 4718
+10:27:20 temp 84 max since last 84 paused total 0 s of 4778
+10:28:20 temp 84 max since last 84 paused total 0 s of 4839
+10:29:21 temp 85 max since last 85 paused total 0 s of 4900
+10:30:21 temp 86 max since last 86 paused total 0 s of 4960
+10:31:22 temp 86 max since last 87 paused total 0 s of 5021
+10:32:23 temp 86 max since last 87 paused total 0 s of 5081
+10:33:24 temp 86 max since last 87 paused total 0 s of 5142
+10:34:24 temp 87 max since last 87 paused total 0 s of 5203
+10:35:25 temp 85 max since last 87 paused total 0 s of 5263
+10:36:25 temp 86 max since last 87 paused total 0 s of 5324
+10:37:26 temp 86 max since last 87 paused total 0 s of 5385
+10:38:27 temp 86 max since last 86 paused total 0 s of 5445
+10:39:28 temp 86 max since last 86 paused total 0 s of 5506
+10:40:28 temp 86 max since last 86 paused total 0 s of 5567
+10:41:28 temp 87 max since last 87 paused total 0 s of 5627
+10:42:29 temp 87 max since last 88 paused total 0 s of 5688
+10:43:30 temp 87 max since last 87 paused total 0 s of 5748
+10:44:31 temp 86 max since last 87 paused total 0 s of 5809
+10:45:31 temp 87 max since last 87 paused total 0 s of 5870
+10:46:32 temp 86 max since last 88 paused total 0 s of 5931
+10:47:32 temp 85 max since last 86 paused total 0 s of 5991
+10:48:33 temp 86 max since last 87 paused total 0 s of 6052
+10:49:34 temp 85 max since last 87 paused total 0 s of 6112
+10:50:34 temp 85 max since last 85 paused total 0 s of 6173
+10:51:34 temp 84 max since last 85 paused total 0 s of 6233
+10:52:35 temp 67 max since last 84 paused total 0 s of 6294
+10:53:36 temp 58 max since last 66 paused total 0 s of 6355
+10:54:37 temp 55 max since last 58 paused total 0 s of 6415
+no training process for 3 min, stopping

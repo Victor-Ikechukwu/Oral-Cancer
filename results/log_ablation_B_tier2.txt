@@ -1,0 +1,11 @@
+{'demographics': ['age_group', 'male', 'skin_white', 'skin_black', 'skin_brown', 'skin_missing'], 'habits': ['tobacco', 'alcohol', 'sun', 'habits_missing'], 'lesion': ['site_buccal_mucosa', 'site_floor_of_mouth', 'site_gingiva', 'site_lip', 'site_palate', 'site_tongue', 'size_cm']}
+B_tier2 gated|rerun AUROC 0.9519 84 s
+B_tier2 gated|only demographics AUROC 0.9382 51 s
+B_tier2 gated|without demographics AUROC 0.9447 51 s
+B_tier2 meta|only demographics AUROC 0.6121 22 s
+B_tier2 gated|only habits AUROC 0.9353 51 s
+B_tier2 gated|without habits AUROC 0.954 51 s
+B_tier2 meta|only habits AUROC 0.38 24 s
+B_tier2 gated|only lesion AUROC 0.9583 52 s
+B_tier2 gated|without lesion AUROC 0.9318 52 s
+B_tier2 meta|only lesion AUROC 0.7665 22 s

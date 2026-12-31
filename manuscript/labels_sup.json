@@ -1,0 +1,1 @@
+{"T:data": "S1", "T:flow": "S2", "T:orA": "S3", "T:orB": "S4", "T:hyper": "S5", "T:epA": "S6", "T:epB": "S7", "T:cmpA": "S8", "T:encA": "S9", "T:calA": "S10", "T:image": "S11", "F:att": "S1", "T:cmpB": "S12", "T:encB": "S13", "T:calB": "S14", "T:resT": "S15", "T:cmpT": "S16", "T:risk": "S17", "F:risk": "S2", "T:joint": "S18", "F:miss": "S3", "T:sens": "S19", "T:dev": "S20"}

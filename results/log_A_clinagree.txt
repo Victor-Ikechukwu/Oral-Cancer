@@ -1,0 +1,7 @@
+convnext 84 s
+swinv2 158 s
+effnetv2 236 s
+resnet50 317 s
+densenet121 391 s
+biomedclip 477 s
+A_clinagree finished 483 s {'biomedclip': 6, 'swinv2': 3, 'convnext': 7, 'densenet121': 9}

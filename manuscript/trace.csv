@@ -1,0 +1,1689 @@
+﻿key,value in paper,results file
+A.n,325,metrics_A.json
+A.pos,64,metrics_A.json
+A.neg,261,metrics_A.json
+A.single,Image only,metrics_A.json
+A.meta.auroc,0.856,metrics_A.json
+A.meta.auprc,0.522,metrics_A.json
+A.meta.brier,0.109,metrics_A.json
+A.meta.brier_raw,0.132,metrics_A.json
+A.meta.ece,0.062,metrics_A.json
+A.meta.ece_raw,0.133,metrics_A.json
+A.meta.auroc_repeat_mean,0.856,metrics_A.json
+A.meta.auroc_repeat_sd,0.009,metrics_A.json
+A.meta.within,0.805,metrics_A.json
+A.meta.auroc_ci,0.799 to 0.903,metrics_A.json
+A.meta.auprc_ci,0.416 to 0.667,metrics_A.json
+A.meta.brier_ci,0.090 to 0.131,metrics_A.json
+A.meta.within_ci,0.701 to 0.887,metrics_A.json
+A.meta.sens,88%,metrics_A.json
+A.meta.sens_ci,82% to 94%,metrics_A.json
+A.meta.spec,66%,metrics_A.json
+A.meta.spec_ci,61% to 71%,metrics_A.json
+A.meta.slope,1.14,metrics_A.json
+A.meta_lr.auroc,0.847,metrics_A.json
+A.meta_lr.auprc,0.501,metrics_A.json
+A.meta_lr.brier,0.110,metrics_A.json
+A.meta_lr.brier_raw,0.134,metrics_A.json
+A.meta_lr.ece,0.079,metrics_A.json
+A.meta_lr.ece_raw,0.148,metrics_A.json
+A.meta_lr.auroc_repeat_mean,0.854,metrics_A.json
+A.meta_lr.auroc_repeat_sd,0.005,metrics_A.json
+A.meta_lr.within,0.797,metrics_A.json
+A.meta_lr.auroc_ci,0.789 to 0.897,metrics_A.json
+A.meta_lr.auprc_ci,0.399 to 0.642,metrics_A.json
+A.meta_lr.brier_ci,0.090 to 0.133,metrics_A.json
+A.meta_lr.within_ci,0.691 to 0.880,metrics_A.json
+A.meta_lr.sens,88%,metrics_A.json
+A.meta_lr.sens_ci,80% to 95%,metrics_A.json
+A.meta_lr.spec,68%,metrics_A.json
+A.meta_lr.spec_ci,63% to 72%,metrics_A.json
+A.meta_lr.slope,1.03,metrics_A.json
+A.meta_gb.auroc,0.838,metrics_A.json
+A.meta_gb.auprc,0.482,metrics_A.json
+A.meta_gb.brier,0.109,metrics_A.json
+A.meta_gb.brier_raw,0.137,metrics_A.json
+A.meta_gb.ece,0.053,metrics_A.json
+A.meta_gb.ece_raw,0.147,metrics_A.json
+A.meta_gb.auroc_repeat_mean,0.840,metrics_A.json
+A.meta_gb.auroc_repeat_sd,0.008,metrics_A.json
+A.meta_gb.within,0.779,metrics_A.json
+A.meta_gb.auroc_ci,0.772 to 0.892,metrics_A.json
+A.meta_gb.auprc_ci,0.387 to 0.613,metrics_A.json
+A.meta_gb.brier_ci,0.090 to 0.130,metrics_A.json
+A.meta_gb.within_ci,0.665 to 0.869,metrics_A.json
+A.meta_gb.sens,89%,metrics_A.json
+A.meta_gb.sens_ci,81% to 96%,metrics_A.json
+A.meta_gb.spec,69%,metrics_A.json
+A.meta_gb.spec_ci,65% to 74%,metrics_A.json
+A.meta_gb.slope,1.07,metrics_A.json
+A.image.auroc,0.904,metrics_A.json
+A.image.auprc,0.735,metrics_A.json
+A.image.brier,0.091,metrics_A.json
+A.image.brier_raw,0.096,metrics_A.json
+A.image.ece,0.034,metrics_A.json
+A.image.ece_raw,0.067,metrics_A.json
+A.image.auroc_repeat_mean,0.873,metrics_A.json
+A.image.auroc_repeat_sd,0.019,metrics_A.json
+A.image.within,0.870,metrics_A.json
+A.image.auroc_ci,0.861 to 0.942,metrics_A.json
+A.image.auprc_ci,0.622 to 0.835,metrics_A.json
+A.image.brier_ci,0.073 to 0.110,metrics_A.json
+A.image.within_ci,0.808 to 0.923,metrics_A.json
+A.image.sens,85%,metrics_A.json
+A.image.sens_ci,78% to 92%,metrics_A.json
+A.image.spec,68%,metrics_A.json
+A.image.spec_ci,63% to 72%,metrics_A.json
+A.image.slope,1.32,metrics_A.json
+A.concat.auroc,0.932,metrics_A.json
+A.concat.auprc,0.769,metrics_A.json
+A.concat.brier,0.083,metrics_A.json
+A.concat.brier_raw,0.086,metrics_A.json
+A.concat.ece,0.032,metrics_A.json
+A.concat.ece_raw,0.051,metrics_A.json
+A.concat.auroc_repeat_mean,0.914,metrics_A.json
+A.concat.auroc_repeat_sd,0.008,metrics_A.json
+A.concat.within,0.921,metrics_A.json
+A.concat.auroc_ci,0.900 to 0.959,metrics_A.json
+A.concat.auprc_ci,0.666 to 0.864,metrics_A.json
+A.concat.brier_ci,0.066 to 0.102,metrics_A.json
+A.concat.within_ci,0.882 to 0.954,metrics_A.json
+A.concat.sens,89%,metrics_A.json
+A.concat.sens_ci,83% to 94%,metrics_A.json
+A.concat.spec,81%,metrics_A.json
+A.concat.spec_ci,77% to 85%,metrics_A.json
+A.concat.slope,1.22,metrics_A.json
+A.gated.auroc,0.932,metrics_A.json
+A.gated.auprc,0.780,metrics_A.json
+A.gated.brier,0.085,metrics_A.json
+A.gated.brier_raw,0.089,metrics_A.json
+A.gated.ece,0.043,metrics_A.json
+A.gated.ece_raw,0.056,metrics_A.json
+A.gated.auroc_repeat_mean,0.916,metrics_A.json
+A.gated.auroc_repeat_sd,0.009,metrics_A.json
+A.gated.within,0.917,metrics_A.json
+A.gated.auroc_ci,0.903 to 0.959,metrics_A.json
+A.gated.auprc_ci,0.684 to 0.862,metrics_A.json
+A.gated.brier_ci,0.067 to 0.104,metrics_A.json
+A.gated.within_ci,0.878 to 0.951,metrics_A.json
+A.gated.sens,86%,metrics_A.json
+A.gated.sens_ci,78% to 93%,metrics_A.json
+A.gated.spec,80%,metrics_A.json
+A.gated.spec_ci,75% to 84%,metrics_A.json
+A.gated.slope,1.18,metrics_A.json
+A.cross.auroc,0.929,metrics_A.json
+A.cross.auprc,0.756,metrics_A.json
+A.cross.brier,0.088,metrics_A.json
+A.cross.brier_raw,0.092,metrics_A.json
+A.cross.ece,0.032,metrics_A.json
+A.cross.ece_raw,0.048,metrics_A.json
+A.cross.auroc_repeat_mean,0.913,metrics_A.json
+A.cross.auroc_repeat_sd,0.008,metrics_A.json
+A.cross.within,0.916,metrics_A.json
+A.cross.auroc_ci,0.899 to 0.956,metrics_A.json
+A.cross.auprc_ci,0.649 to 0.850,metrics_A.json
+A.cross.brier_ci,0.069 to 0.107,metrics_A.json
+A.cross.within_ci,0.878 to 0.948,metrics_A.json
+A.cross.sens,89%,metrics_A.json
+A.cross.sens_ci,83% to 94%,metrics_A.json
+A.cross.spec,77%,metrics_A.json
+A.cross.spec_ci,73% to 82%,metrics_A.json
+A.cross.slope,1.21,metrics_A.json
+A.late.auroc,0.927,metrics_A.json
+A.late.auprc,0.771,metrics_A.json
+A.late.brier,0.083,metrics_A.json
+A.late.brier_raw,0.111,metrics_A.json
+A.late.ece,0.027,metrics_A.json
+A.late.ece_raw,0.136,metrics_A.json
+A.late.auroc_repeat_mean,0.915,metrics_A.json
+A.late.auroc_repeat_sd,0.009,metrics_A.json
+A.late.within,0.908,metrics_A.json
+A.late.auroc_ci,0.894 to 0.956,metrics_A.json
+A.late.auprc_ci,0.668 to 0.861,metrics_A.json
+A.late.brier_ci,0.064 to 0.102,metrics_A.json
+A.late.within_ci,0.863 to 0.947,metrics_A.json
+A.late.sens,87%,metrics_A.json
+A.late.sens_ci,80% to 93%,metrics_A.json
+A.late.spec,81%,metrics_A.json
+A.late.spec_ci,77% to 85%,metrics_A.json
+A.late.slope,1.09,metrics_A.json
+A.concat-image.d,+0.028,metrics_A.json
+A.concat-image.da,0.028,metrics_A.json
+A.concat-image.ci,+0.002 to +0.056,metrics_A.json
+A.concat-image.p,= 0.039,metrics_A.json
+A.concat-image.pd,= 0.043,metrics_A.json
+A.concat-image.ph,= 0.117,metrics_A.json
+A.concat-image.wd,+0.051,metrics_A.json
+A.concat-image.wci,+0.008 to +0.099,metrics_A.json
+A.concat-image.wp,= 0.018,metrics_A.json
+A.gated-image.d,+0.029,metrics_A.json
+A.gated-image.da,0.029,metrics_A.json
+A.gated-image.ci,+0.001 to +0.059,metrics_A.json
+A.gated-image.p,= 0.044,metrics_A.json
+A.gated-image.pd,= 0.049,metrics_A.json
+A.gated-image.wd,+0.047,metrics_A.json
+A.gated-image.wci,+0.001 to +0.097,metrics_A.json
+A.gated-image.wp,= 0.048,metrics_A.json
+A.cross-image.d,+0.025,metrics_A.json
+A.cross-image.da,0.025,metrics_A.json
+A.cross-image.ci,−0.003 to +0.055,metrics_A.json
+A.cross-image.p,= 0.083,metrics_A.json
+A.cross-image.pd,= 0.081,metrics_A.json
+A.cross-image.ph,= 0.117,metrics_A.json
+A.cross-image.wd,+0.046,metrics_A.json
+A.cross-image.wci,−0.001 to +0.093,metrics_A.json
+A.cross-image.wp,= 0.052,metrics_A.json
+A.late-image.d,+0.024,metrics_A.json
+A.late-image.da,0.024,metrics_A.json
+A.late-image.ci,+0.000 to +0.049,metrics_A.json
+A.late-image.p,= 0.049,metrics_A.json
+A.late-image.pd,= 0.055,metrics_A.json
+A.late-image.ph,= 0.117,metrics_A.json
+A.late-image.wd,+0.038,metrics_A.json
+A.late-image.wci,+0.000 to +0.082,metrics_A.json
+A.late-image.wp,= 0.047,metrics_A.json
+A.image-meta_lr.d,+0.057,metrics_A.json
+A.image-meta_lr.da,0.057,metrics_A.json
+A.image-meta_lr.ci,−0.001 to +0.119,metrics_A.json
+A.image-meta_lr.p,= 0.059,metrics_A.json
+A.image-meta_lr.pd,= 0.059,metrics_A.json
+A.image-meta_lr.wd,+0.073,metrics_A.json
+A.image-meta_lr.wci,−0.030 to +0.191,metrics_A.json
+A.image-meta_lr.wp,= 0.177,metrics_A.json
+A.gated.vs.d,+0.029,metrics_A.json
+A.gated.vs.da,0.029,metrics_A.json
+A.gated.vs.ci,+0.001 to +0.059,metrics_A.json
+A.gated.vs.p,= 0.044,metrics_A.json
+A.gated.vs.pd,= 0.049,metrics_A.json
+A.gated.vs.wd,+0.047,metrics_A.json
+A.gated.vs.wci,+0.001 to +0.097,metrics_A.json
+A.gated.vs.wp,= 0.048,metrics_A.json
+A.concat.vs.d,+0.028,metrics_A.json
+A.concat.vs.da,0.028,metrics_A.json
+A.concat.vs.ci,+0.002 to +0.056,metrics_A.json
+A.concat.vs.p,= 0.039,metrics_A.json
+A.concat.vs.pd,= 0.043,metrics_A.json
+A.concat.vs.ph,= 0.117,metrics_A.json
+A.concat.vs.wd,+0.051,metrics_A.json
+A.concat.vs.wci,+0.008 to +0.099,metrics_A.json
+A.concat.vs.wp,= 0.018,metrics_A.json
+A.cross.vs.d,+0.025,metrics_A.json
+A.cross.vs.da,0.025,metrics_A.json
+A.cross.vs.ci,−0.003 to +0.055,metrics_A.json
+A.cross.vs.p,= 0.083,metrics_A.json
+A.cross.vs.pd,= 0.081,metrics_A.json
+A.cross.vs.ph,= 0.117,metrics_A.json
+A.cross.vs.wd,+0.046,metrics_A.json
+A.cross.vs.wci,−0.001 to +0.093,metrics_A.json
+A.cross.vs.wp,= 0.052,metrics_A.json
+A.late.vs.d,+0.024,metrics_A.json
+A.late.vs.da,0.024,metrics_A.json
+A.late.vs.ci,+0.000 to +0.049,metrics_A.json
+A.late.vs.p,= 0.049,metrics_A.json
+A.late.vs.pd,= 0.055,metrics_A.json
+A.late.vs.ph,= 0.117,metrics_A.json
+A.late.vs.wd,+0.038,metrics_A.json
+A.late.vs.wci,+0.000 to +0.082,metrics_A.json
+A.late.vs.wp,= 0.047,metrics_A.json
+A.camp,0.737,metrics_A.json
+A.camp_ci,0.645 to 0.815,metrics_A.json
+A.camera,0.534,metrics_A.json
+A.camera_ci,0.453 to 0.619,metrics_A.json
+B.n,77,metrics_B.json
+B.pos,29,metrics_B.json
+B.neg,48,metrics_B.json
+B.single,Image only,metrics_B.json
+B.meta.auroc,0.602,metrics_B.json
+B.meta.auprc,0.537,metrics_B.json
+B.meta.brier,0.236,metrics_B.json
+B.meta.brier_raw,0.253,metrics_B.json
+B.meta.ece,0.126,metrics_B.json
+B.meta.ece_raw,0.207,metrics_B.json
+B.meta.auroc_repeat_mean,0.583,metrics_B.json
+B.meta.auroc_repeat_sd,0.050,metrics_B.json
+B.meta.auroc_ci,0.450 to 0.746,metrics_B.json
+B.meta.auprc_ci,0.368 to 0.721,metrics_B.json
+B.meta.brier_ci,0.202 to 0.275,metrics_B.json
+B.meta.sens,85%,metrics_B.json
+B.meta.sens_ci,72% to 96%,metrics_B.json
+B.meta.spec,12%,metrics_B.json
+B.meta.spec_ci,6% to 20%,metrics_B.json
+B.meta.slope,0.34,metrics_B.json
+B.meta_lr.auroc,0.606,metrics_B.json
+B.meta_lr.auprc,0.481,metrics_B.json
+B.meta_lr.brier,0.237,metrics_B.json
+B.meta_lr.brier_raw,0.251,metrics_B.json
+B.meta_lr.ece,0.175,metrics_B.json
+B.meta_lr.ece_raw,0.234,metrics_B.json
+B.meta_lr.auroc_repeat_mean,0.604,metrics_B.json
+B.meta_lr.auroc_repeat_sd,0.043,metrics_B.json
+B.meta_lr.auroc_ci,0.451 to 0.750,metrics_B.json
+B.meta_lr.auprc_ci,0.328 to 0.697,metrics_B.json
+B.meta_lr.brier_ci,0.202 to 0.279,metrics_B.json
+B.meta_lr.sens,87%,metrics_B.json
+B.meta_lr.sens_ci,74% to 99%,metrics_B.json
+B.meta_lr.spec,14%,metrics_B.json
+B.meta_lr.spec_ci,7% to 23%,metrics_B.json
+B.meta_lr.slope,0.17,metrics_B.json
+B.meta_gb.auroc,0.567,metrics_B.json
+B.meta_gb.auprc,0.440,metrics_B.json
+B.meta_gb.brier,0.234,metrics_B.json
+B.meta_gb.brier_raw,0.247,metrics_B.json
+B.meta_gb.ece,0.146,metrics_B.json
+B.meta_gb.ece_raw,0.143,metrics_B.json
+B.meta_gb.auroc_repeat_mean,0.576,metrics_B.json
+B.meta_gb.auroc_repeat_sd,0.052,metrics_B.json
+B.meta_gb.auroc_ci,0.413 to 0.724,metrics_B.json
+B.meta_gb.auprc_ci,0.299 to 0.671,metrics_B.json
+B.meta_gb.brier_ci,0.199 to 0.278,metrics_B.json
+B.meta_gb.sens,77%,metrics_B.json
+B.meta_gb.sens_ci,62% to 92%,metrics_B.json
+B.meta_gb.spec,33%,metrics_B.json
+B.meta_gb.spec_ci,23% to 45%,metrics_B.json
+B.meta_gb.slope,0.50,metrics_B.json
+B.image.auroc,0.945,metrics_B.json
+B.image.auprc,0.933,metrics_B.json
+B.image.brier,0.084,metrics_B.json
+B.image.brier_raw,0.086,metrics_B.json
+B.image.ece,0.068,metrics_B.json
+B.image.ece_raw,0.057,metrics_B.json
+B.image.auroc_repeat_mean,0.929,metrics_B.json
+B.image.auroc_repeat_sd,0.013,metrics_B.json
+B.image.auroc_ci,0.886 to 0.990,metrics_B.json
+B.image.auprc_ci,0.860 to 0.984,metrics_B.json
+B.image.brier_ci,0.043 to 0.136,metrics_B.json
+B.image.sens,85%,metrics_B.json
+B.image.sens_ci,74% to 95%,metrics_B.json
+B.image.spec,88%,metrics_B.json
+B.image.spec_ci,79% to 95%,metrics_B.json
+B.image.slope,0.98,metrics_B.json
+B.concat.auroc,0.929,metrics_B.json
+B.concat.auprc,0.918,metrics_B.json
+B.concat.brier,0.096,metrics_B.json
+B.concat.brier_raw,0.096,metrics_B.json
+B.concat.ece,0.068,metrics_B.json
+B.concat.ece_raw,0.067,metrics_B.json
+B.concat.auroc_repeat_mean,0.910,metrics_B.json
+B.concat.auroc_repeat_sd,0.016,metrics_B.json
+B.concat.auroc_ci,0.853 to 0.987,metrics_B.json
+B.concat.auprc_ci,0.840 to 0.977,metrics_B.json
+B.concat.brier_ci,0.052 to 0.149,metrics_B.json
+B.concat.sens,87%,metrics_B.json
+B.concat.sens_ci,76% to 97%,metrics_B.json
+B.concat.spec,80%,metrics_B.json
+B.concat.spec_ci,70% to 88%,metrics_B.json
+B.concat.slope,1.05,metrics_B.json
+B.gated.auroc,0.930,metrics_B.json
+B.gated.auprc,0.922,metrics_B.json
+B.gated.brier,0.094,metrics_B.json
+B.gated.brier_raw,0.094,metrics_B.json
+B.gated.ece,0.059,metrics_B.json
+B.gated.ece_raw,0.067,metrics_B.json
+B.gated.auroc_repeat_mean,0.911,metrics_B.json
+B.gated.auroc_repeat_sd,0.019,metrics_B.json
+B.gated.auroc_ci,0.859 to 0.987,metrics_B.json
+B.gated.auprc_ci,0.846 to 0.979,metrics_B.json
+B.gated.brier_ci,0.051 to 0.145,metrics_B.json
+B.gated.sens,87%,metrics_B.json
+B.gated.sens_ci,75% to 97%,metrics_B.json
+B.gated.spec,81%,metrics_B.json
+B.gated.spec_ci,71% to 89%,metrics_B.json
+B.gated.slope,1.05,metrics_B.json
+B.cross.auroc,0.920,metrics_B.json
+B.cross.auprc,0.910,metrics_B.json
+B.cross.brier,0.105,metrics_B.json
+B.cross.brier_raw,0.102,metrics_B.json
+B.cross.ece,0.089,metrics_B.json
+B.cross.ece_raw,0.072,metrics_B.json
+B.cross.auroc_repeat_mean,0.900,metrics_B.json
+B.cross.auroc_repeat_sd,0.022,metrics_B.json
+B.cross.auroc_ci,0.838 to 0.985,metrics_B.json
+B.cross.auprc_ci,0.826 to 0.976,metrics_B.json
+B.cross.brier_ci,0.063 to 0.159,metrics_B.json
+B.cross.sens,85%,metrics_B.json
+B.cross.sens_ci,73% to 97%,metrics_B.json
+B.cross.spec,74%,metrics_B.json
+B.cross.spec_ci,64% to 83%,metrics_B.json
+B.cross.slope,1.20,metrics_B.json
+B.late.auroc,0.938,metrics_B.json
+B.late.auprc,0.924,metrics_B.json
+B.late.brier,0.086,metrics_B.json
+B.late.brier_raw,0.090,metrics_B.json
+B.late.ece,0.070,metrics_B.json
+B.late.ece_raw,0.076,metrics_B.json
+B.late.auroc_repeat_mean,0.922,metrics_B.json
+B.late.auroc_repeat_sd,0.017,metrics_B.json
+B.late.auroc_ci,0.876 to 0.987,metrics_B.json
+B.late.auprc_ci,0.848 to 0.980,metrics_B.json
+B.late.brier_ci,0.043 to 0.140,metrics_B.json
+B.late.sens,84%,metrics_B.json
+B.late.sens_ci,72% to 96%,metrics_B.json
+B.late.spec,88%,metrics_B.json
+B.late.spec_ci,79% to 95%,metrics_B.json
+B.late.slope,0.95,metrics_B.json
+B.concat-image.d,−0.017,metrics_B.json
+B.concat-image.da,0.017,metrics_B.json
+B.concat-image.ci,−0.047 to +0.006,metrics_B.json
+B.concat-image.p,= 0.198,metrics_B.json
+B.concat-image.pd,= 0.170,metrics_B.json
+B.concat-image.ph,= 0.312,metrics_B.json
+B.gated-image.d,−0.015,metrics_B.json
+B.gated-image.da,0.015,metrics_B.json
+B.gated-image.ci,−0.045 to +0.008,metrics_B.json
+B.gated-image.p,= 0.246,metrics_B.json
+B.gated-image.pd,= 0.255,metrics_B.json
+B.cross-image.d,−0.026,metrics_B.json
+B.cross-image.da,0.026,metrics_B.json
+B.cross-image.ci,−0.070 to +0.006,metrics_B.json
+B.cross-image.p,= 0.156,metrics_B.json
+B.cross-image.pd,= 0.147,metrics_B.json
+B.cross-image.ph,= 0.312,metrics_B.json
+B.late-image.d,−0.008,metrics_B.json
+B.late-image.da,0.008,metrics_B.json
+B.late-image.ci,−0.019 to −0.001,metrics_B.json
+B.late-image.p,= 0.046,metrics_B.json
+B.late-image.pd,= 0.068,metrics_B.json
+B.late-image.ph,= 0.138,metrics_B.json
+B.image-meta_lr.d,+0.339,metrics_B.json
+B.image-meta_lr.da,0.339,metrics_B.json
+B.image-meta_lr.ci,+0.195 to +0.487,metrics_B.json
+B.image-meta_lr.p,= 0.001,metrics_B.json
+B.image-meta_lr.pd,< 0.001,metrics_B.json
+B.gated.vs.d,−0.015,metrics_B.json
+B.gated.vs.da,0.015,metrics_B.json
+B.gated.vs.ci,−0.045 to +0.008,metrics_B.json
+B.gated.vs.p,= 0.246,metrics_B.json
+B.gated.vs.pd,= 0.255,metrics_B.json
+B.concat.vs.d,−0.017,metrics_B.json
+B.concat.vs.da,0.017,metrics_B.json
+B.concat.vs.ci,−0.047 to +0.006,metrics_B.json
+B.concat.vs.p,= 0.198,metrics_B.json
+B.concat.vs.pd,= 0.170,metrics_B.json
+B.concat.vs.ph,= 0.312,metrics_B.json
+B.cross.vs.d,−0.026,metrics_B.json
+B.cross.vs.da,0.026,metrics_B.json
+B.cross.vs.ci,−0.070 to +0.006,metrics_B.json
+B.cross.vs.p,= 0.156,metrics_B.json
+B.cross.vs.pd,= 0.147,metrics_B.json
+B.cross.vs.ph,= 0.312,metrics_B.json
+B.late.vs.d,−0.008,metrics_B.json
+B.late.vs.da,0.008,metrics_B.json
+B.late.vs.ci,−0.019 to −0.001,metrics_B.json
+B.late.vs.p,= 0.046,metrics_B.json
+B.late.vs.pd,= 0.068,metrics_B.json
+B.late.vs.ph,= 0.138,metrics_B.json
+B_tier2.n,77,metrics_B_tier2.json
+B_tier2.pos,29,metrics_B_tier2.json
+B_tier2.neg,48,metrics_B_tier2.json
+B_tier2.single,Image only,metrics_B_tier2.json
+B_tier2.meta.auroc,0.754,metrics_B_tier2.json
+B_tier2.meta.auprc,0.644,metrics_B_tier2.json
+B_tier2.meta.brier,0.204,metrics_B_tier2.json
+B_tier2.meta.brier_raw,0.200,metrics_B_tier2.json
+B_tier2.meta.ece,0.114,metrics_B_tier2.json
+B_tier2.meta.ece_raw,0.137,metrics_B_tier2.json
+B_tier2.meta.auroc_repeat_mean,0.732,metrics_B_tier2.json
+B_tier2.meta.auroc_repeat_sd,0.046,metrics_B_tier2.json
+B_tier2.meta.auroc_ci,0.620 to 0.876,metrics_B_tier2.json
+B_tier2.meta.auprc_ci,0.450 to 0.845,metrics_B_tier2.json
+B_tier2.meta.brier_ci,0.164 to 0.250,metrics_B_tier2.json
+B_tier2.meta.sens,85%,metrics_B_tier2.json
+B_tier2.meta.sens_ci,73% to 95%,metrics_B_tier2.json
+B_tier2.meta.spec,38%,metrics_B_tier2.json
+B_tier2.meta.spec_ci,28% to 50%,metrics_B_tier2.json
+B_tier2.meta.slope,1.07,metrics_B_tier2.json
+B_tier2.meta_lr.auroc,0.769,metrics_B_tier2.json
+B_tier2.meta_lr.auprc,0.657,metrics_B_tier2.json
+B_tier2.meta_lr.brier,0.201,metrics_B_tier2.json
+B_tier2.meta_lr.brier_raw,0.198,metrics_B_tier2.json
+B_tier2.meta_lr.ece,0.114,metrics_B_tier2.json
+B_tier2.meta_lr.ece_raw,0.120,metrics_B_tier2.json
+B_tier2.meta_lr.auroc_repeat_mean,0.754,metrics_B_tier2.json
+B_tier2.meta_lr.auroc_repeat_sd,0.031,metrics_B_tier2.json
+B_tier2.meta_lr.auroc_ci,0.639 to 0.881,metrics_B_tier2.json
+B_tier2.meta_lr.auprc_ci,0.473 to 0.852,metrics_B_tier2.json
+B_tier2.meta_lr.brier_ci,0.159 to 0.248,metrics_B_tier2.json
+B_tier2.meta_lr.sens,85%,metrics_B_tier2.json
+B_tier2.meta_lr.sens_ci,73% to 95%,metrics_B_tier2.json
+B_tier2.meta_lr.spec,42%,metrics_B_tier2.json
+B_tier2.meta_lr.spec_ci,32% to 53%,metrics_B_tier2.json
+B_tier2.meta_lr.slope,1.00,metrics_B_tier2.json
+B_tier2.meta_gb.auroc,0.598,metrics_B_tier2.json
+B_tier2.meta_gb.auprc,0.483,metrics_B_tier2.json
+B_tier2.meta_gb.brier,0.233,metrics_B_tier2.json
+B_tier2.meta_gb.brier_raw,0.240,metrics_B_tier2.json
+B_tier2.meta_gb.ece,0.128,metrics_B_tier2.json
+B_tier2.meta_gb.ece_raw,0.158,metrics_B_tier2.json
+B_tier2.meta_gb.auroc_repeat_mean,0.591,metrics_B_tier2.json
+B_tier2.meta_gb.auroc_repeat_sd,0.052,metrics_B_tier2.json
+B_tier2.meta_gb.auroc_ci,0.448 to 0.748,metrics_B_tier2.json
+B_tier2.meta_gb.auprc_ci,0.319 to 0.712,metrics_B_tier2.json
+B_tier2.meta_gb.brier_ci,0.199 to 0.272,metrics_B_tier2.json
+B_tier2.meta_gb.sens,84%,metrics_B_tier2.json
+B_tier2.meta_gb.sens_ci,74% to 93%,metrics_B_tier2.json
+B_tier2.meta_gb.spec,22%,metrics_B_tier2.json
+B_tier2.meta_gb.spec_ci,14% to 31%,metrics_B_tier2.json
+B_tier2.meta_gb.slope,0.84,metrics_B_tier2.json
+B_tier2.image.auroc,0.945,metrics_B_tier2.json
+B_tier2.image.auprc,0.933,metrics_B_tier2.json
+B_tier2.image.brier,0.084,metrics_B_tier2.json
+B_tier2.image.brier_raw,0.086,metrics_B_tier2.json
+B_tier2.image.ece,0.068,metrics_B_tier2.json
+B_tier2.image.ece_raw,0.057,metrics_B_tier2.json
+B_tier2.image.auroc_repeat_mean,0.929,metrics_B_tier2.json
+B_tier2.image.auroc_repeat_sd,0.013,metrics_B_tier2.json
+B_tier2.image.auroc_ci,0.886 to 0.990,metrics_B_tier2.json
+B_tier2.image.auprc_ci,0.860 to 0.984,metrics_B_tier2.json
+B_tier2.image.brier_ci,0.043 to 0.136,metrics_B_tier2.json
+B_tier2.image.sens,85%,metrics_B_tier2.json
+B_tier2.image.sens_ci,74% to 95%,metrics_B_tier2.json
+B_tier2.image.spec,88%,metrics_B_tier2.json
+B_tier2.image.spec_ci,79% to 95%,metrics_B_tier2.json
+B_tier2.image.slope,0.98,metrics_B_tier2.json
+B_tier2.concat.auroc,0.951,metrics_B_tier2.json
+B_tier2.concat.auprc,0.942,metrics_B_tier2.json
+B_tier2.concat.brier,0.079,metrics_B_tier2.json
+B_tier2.concat.brier_raw,0.083,metrics_B_tier2.json
+B_tier2.concat.ece,0.052,metrics_B_tier2.json
+B_tier2.concat.ece_raw,0.064,metrics_B_tier2.json
+B_tier2.concat.auroc_repeat_mean,0.936,metrics_B_tier2.json
+B_tier2.concat.auroc_repeat_sd,0.016,metrics_B_tier2.json
+B_tier2.concat.auroc_ci,0.894 to 0.995,metrics_B_tier2.json
+B_tier2.concat.auprc_ci,0.871 to 0.990,metrics_B_tier2.json
+B_tier2.concat.brier_ci,0.041 to 0.127,metrics_B_tier2.json
+B_tier2.concat.sens,86%,metrics_B_tier2.json
+B_tier2.concat.sens_ci,74% to 97%,metrics_B_tier2.json
+B_tier2.concat.spec,87%,metrics_B_tier2.json
+B_tier2.concat.spec_ci,78% to 93%,metrics_B_tier2.json
+B_tier2.concat.slope,1.13,metrics_B_tier2.json
+B_tier2.gated.auroc,0.953,metrics_B_tier2.json
+B_tier2.gated.auprc,0.940,metrics_B_tier2.json
+B_tier2.gated.brier,0.081,metrics_B_tier2.json
+B_tier2.gated.brier_raw,0.084,metrics_B_tier2.json
+B_tier2.gated.ece,0.057,metrics_B_tier2.json
+B_tier2.gated.ece_raw,0.084,metrics_B_tier2.json
+B_tier2.gated.auroc_repeat_mean,0.934,metrics_B_tier2.json
+B_tier2.gated.auroc_repeat_sd,0.018,metrics_B_tier2.json
+B_tier2.gated.auroc_ci,0.898 to 0.994,metrics_B_tier2.json
+B_tier2.gated.auprc_ci,0.871 to 0.989,metrics_B_tier2.json
+B_tier2.gated.brier_ci,0.043 to 0.130,metrics_B_tier2.json
+B_tier2.gated.sens,87%,metrics_B_tier2.json
+B_tier2.gated.sens_ci,76% to 97%,metrics_B_tier2.json
+B_tier2.gated.spec,86%,metrics_B_tier2.json
+B_tier2.gated.spec_ci,78% to 93%,metrics_B_tier2.json
+B_tier2.gated.slope,1.12,metrics_B_tier2.json
+B_tier2.cross.auroc,0.935,metrics_B_tier2.json
+B_tier2.cross.auprc,0.907,metrics_B_tier2.json
+B_tier2.cross.brier,0.096,metrics_B_tier2.json
+B_tier2.cross.brier_raw,0.096,metrics_B_tier2.json
+B_tier2.cross.ece,0.116,metrics_B_tier2.json
+B_tier2.cross.ece_raw,0.090,metrics_B_tier2.json
+B_tier2.cross.auroc_repeat_mean,0.920,metrics_B_tier2.json
+B_tier2.cross.auroc_repeat_sd,0.016,metrics_B_tier2.json
+B_tier2.cross.auroc_ci,0.863 to 0.988,metrics_B_tier2.json
+B_tier2.cross.auprc_ci,0.813 to 0.977,metrics_B_tier2.json
+B_tier2.cross.brier_ci,0.056 to 0.148,metrics_B_tier2.json
+B_tier2.cross.sens,89%,metrics_B_tier2.json
+B_tier2.cross.sens_ci,77% to 98%,metrics_B_tier2.json
+B_tier2.cross.spec,79%,metrics_B_tier2.json
+B_tier2.cross.spec_ci,68% to 88%,metrics_B_tier2.json
+B_tier2.cross.slope,1.23,metrics_B_tier2.json
+B_tier2.late.auroc,0.952,metrics_B_tier2.json
+B_tier2.late.auprc,0.940,metrics_B_tier2.json
+B_tier2.late.brier,0.081,metrics_B_tier2.json
+B_tier2.late.brier_raw,0.087,metrics_B_tier2.json
+B_tier2.late.ece,0.062,metrics_B_tier2.json
+B_tier2.late.ece_raw,0.089,metrics_B_tier2.json
+B_tier2.late.auroc_repeat_mean,0.931,metrics_B_tier2.json
+B_tier2.late.auroc_repeat_sd,0.016,metrics_B_tier2.json
+B_tier2.late.auroc_ci,0.898 to 0.992,metrics_B_tier2.json
+B_tier2.late.auprc_ci,0.871 to 0.988,metrics_B_tier2.json
+B_tier2.late.brier_ci,0.041 to 0.132,metrics_B_tier2.json
+B_tier2.late.sens,85%,metrics_B_tier2.json
+B_tier2.late.sens_ci,72% to 96%,metrics_B_tier2.json
+B_tier2.late.spec,89%,metrics_B_tier2.json
+B_tier2.late.spec_ci,81% to 95%,metrics_B_tier2.json
+B_tier2.late.slope,0.98,metrics_B_tier2.json
+B_tier2.concat-image.d,+0.006,metrics_B_tier2.json
+B_tier2.concat-image.da,0.006,metrics_B_tier2.json
+B_tier2.concat-image.ci,−0.013 to +0.028,metrics_B_tier2.json
+B_tier2.concat-image.p,= 0.558,metrics_B_tier2.json
+B_tier2.concat-image.pd,= 0.531,metrics_B_tier2.json
+B_tier2.concat-image.ph,= 1.000,metrics_B_tier2.json
+B_tier2.gated-image.d,+0.007,metrics_B_tier2.json
+B_tier2.gated-image.da,0.007,metrics_B_tier2.json
+B_tier2.gated-image.ci,−0.010 to +0.028,metrics_B_tier2.json
+B_tier2.gated-image.p,= 0.434,metrics_B_tier2.json
+B_tier2.gated-image.pd,= 0.431,metrics_B_tier2.json
+B_tier2.cross-image.d,−0.010,metrics_B_tier2.json
+B_tier2.cross-image.da,0.010,metrics_B_tier2.json
+B_tier2.cross-image.ci,−0.056 to +0.029,metrics_B_tier2.json
+B_tier2.cross-image.p,= 0.652,metrics_B_tier2.json
+B_tier2.cross-image.pd,= 0.599,metrics_B_tier2.json
+B_tier2.cross-image.ph,= 1.000,metrics_B_tier2.json
+B_tier2.late-image.d,+0.006,metrics_B_tier2.json
+B_tier2.late-image.da,0.006,metrics_B_tier2.json
+B_tier2.late-image.ci,−0.004 to +0.021,metrics_B_tier2.json
+B_tier2.late-image.p,= 0.270,metrics_B_tier2.json
+B_tier2.late-image.pd,= 0.273,metrics_B_tier2.json
+B_tier2.late-image.ph,= 0.810,metrics_B_tier2.json
+B_tier2.image-meta_lr.d,+0.177,metrics_B_tier2.json
+B_tier2.image-meta_lr.da,0.177,metrics_B_tier2.json
+B_tier2.image-meta_lr.ci,+0.055 to +0.310,metrics_B_tier2.json
+B_tier2.image-meta_lr.p,= 0.005,metrics_B_tier2.json
+B_tier2.image-meta_lr.pd,= 0.002,metrics_B_tier2.json
+B_tier2.gated.vs.d,+0.007,metrics_B_tier2.json
+B_tier2.gated.vs.da,0.007,metrics_B_tier2.json
+B_tier2.gated.vs.ci,−0.010 to +0.028,metrics_B_tier2.json
+B_tier2.gated.vs.p,= 0.434,metrics_B_tier2.json
+B_tier2.gated.vs.pd,= 0.431,metrics_B_tier2.json
+B_tier2.concat.vs.d,+0.006,metrics_B_tier2.json
+B_tier2.concat.vs.da,0.006,metrics_B_tier2.json
+B_tier2.concat.vs.ci,−0.013 to +0.028,metrics_B_tier2.json
+B_tier2.concat.vs.p,= 0.558,metrics_B_tier2.json
+B_tier2.concat.vs.pd,= 0.531,metrics_B_tier2.json
+B_tier2.concat.vs.ph,= 1.000,metrics_B_tier2.json
+B_tier2.cross.vs.d,−0.010,metrics_B_tier2.json
+B_tier2.cross.vs.da,0.010,metrics_B_tier2.json
+B_tier2.cross.vs.ci,−0.056 to +0.029,metrics_B_tier2.json
+B_tier2.cross.vs.p,= 0.652,metrics_B_tier2.json
+B_tier2.cross.vs.pd,= 0.599,metrics_B_tier2.json
+B_tier2.cross.vs.ph,= 1.000,metrics_B_tier2.json
+B_tier2.late.vs.d,+0.006,metrics_B_tier2.json
+B_tier2.late.vs.da,0.006,metrics_B_tier2.json
+B_tier2.late.vs.ci,−0.004 to +0.021,metrics_B_tier2.json
+B_tier2.late.vs.p,= 0.270,metrics_B_tier2.json
+B_tier2.late.vs.pd,= 0.273,metrics_B_tier2.json
+B_tier2.late.vs.ph,= 0.810,metrics_B_tier2.json
+A_noconflict.n,313,metrics_A_noconflict.json
+A_noconflict.pos,54,metrics_A_noconflict.json
+A_noconflict.neg,259,metrics_A_noconflict.json
+A_noconflict.single,Image only,metrics_A_noconflict.json
+A_noconflict.meta.auroc,0.856,metrics_A_noconflict.json
+A_noconflict.meta.auprc,0.471,metrics_A_noconflict.json
+A_noconflict.meta.brier,0.102,metrics_A_noconflict.json
+A_noconflict.meta.brier_raw,0.132,metrics_A_noconflict.json
+A_noconflict.meta.ece,0.046,metrics_A_noconflict.json
+A_noconflict.meta.ece_raw,0.151,metrics_A_noconflict.json
+A_noconflict.meta.auroc_repeat_mean,0.855,metrics_A_noconflict.json
+A_noconflict.meta.auroc_repeat_sd,0.015,metrics_A_noconflict.json
+A_noconflict.meta.within,0.781,metrics_A_noconflict.json
+A_noconflict.meta.auroc_ci,0.804 to 0.906,metrics_A_noconflict.json
+A_noconflict.meta.auprc_ci,0.369 to 0.622,metrics_A_noconflict.json
+A_noconflict.meta.brier_ci,0.083 to 0.120,metrics_A_noconflict.json
+A_noconflict.meta.within_ci,0.680 to 0.871,metrics_A_noconflict.json
+A_noconflict.meta.sens,93%,metrics_A_noconflict.json
+A_noconflict.meta.sens_ci,86% to 98%,metrics_A_noconflict.json
+A_noconflict.meta.spec,58%,metrics_A_noconflict.json
+A_noconflict.meta.spec_ci,54% to 64%,metrics_A_noconflict.json
+A_noconflict.meta.slope,1.23,metrics_A_noconflict.json
+A_noconflict.meta_lr.auroc,0.851,metrics_A_noconflict.json
+A_noconflict.meta_lr.auprc,0.459,metrics_A_noconflict.json
+A_noconflict.meta_lr.brier,0.104,metrics_A_noconflict.json
+A_noconflict.meta_lr.brier_raw,0.136,metrics_A_noconflict.json
+A_noconflict.meta_lr.ece,0.050,metrics_A_noconflict.json
+A_noconflict.meta_lr.ece_raw,0.159,metrics_A_noconflict.json
+A_noconflict.meta_lr.auroc_repeat_mean,0.853,metrics_A_noconflict.json
+A_noconflict.meta_lr.auroc_repeat_sd,0.009,metrics_A_noconflict.json
+A_noconflict.meta_lr.within,0.772,metrics_A_noconflict.json
+A_noconflict.meta_lr.auroc_ci,0.795 to 0.901,metrics_A_noconflict.json
+A_noconflict.meta_lr.auprc_ci,0.355 to 0.602,metrics_A_noconflict.json
+A_noconflict.meta_lr.brier_ci,0.085 to 0.124,metrics_A_noconflict.json
+A_noconflict.meta_lr.within_ci,0.665 to 0.867,metrics_A_noconflict.json
+A_noconflict.meta_lr.sens,90%,metrics_A_noconflict.json
+A_noconflict.meta_lr.sens_ci,82% to 96%,metrics_A_noconflict.json
+A_noconflict.meta_lr.spec,65%,metrics_A_noconflict.json
+A_noconflict.meta_lr.spec_ci,60% to 70%,metrics_A_noconflict.json
+A_noconflict.meta_lr.slope,1.10,metrics_A_noconflict.json
+A_noconflict.meta_gb.auroc,0.823,metrics_A_noconflict.json
+A_noconflict.meta_gb.auprc,0.433,metrics_A_noconflict.json
+A_noconflict.meta_gb.brier,0.103,metrics_A_noconflict.json
+A_noconflict.meta_gb.brier_raw,0.139,metrics_A_noconflict.json
+A_noconflict.meta_gb.ece,0.064,metrics_A_noconflict.json
+A_noconflict.meta_gb.ece_raw,0.168,metrics_A_noconflict.json
+A_noconflict.meta_gb.auroc_repeat_mean,0.825,metrics_A_noconflict.json
+A_noconflict.meta_gb.auroc_repeat_sd,0.010,metrics_A_noconflict.json
+A_noconflict.meta_gb.within,0.719,metrics_A_noconflict.json
+A_noconflict.meta_gb.auroc_ci,0.758 to 0.886,metrics_A_noconflict.json
+A_noconflict.meta_gb.auprc_ci,0.333 to 0.580,metrics_A_noconflict.json
+A_noconflict.meta_gb.brier_ci,0.084 to 0.122,metrics_A_noconflict.json
+A_noconflict.meta_gb.within_ci,0.590 to 0.839,metrics_A_noconflict.json
+A_noconflict.meta_gb.sens,90%,metrics_A_noconflict.json
+A_noconflict.meta_gb.sens_ci,82% to 97%,metrics_A_noconflict.json
+A_noconflict.meta_gb.spec,58%,metrics_A_noconflict.json
+A_noconflict.meta_gb.spec_ci,53% to 62%,metrics_A_noconflict.json
+A_noconflict.meta_gb.slope,1.14,metrics_A_noconflict.json
+A_noconflict.image.auroc,0.907,metrics_A_noconflict.json
+A_noconflict.image.auprc,0.743,metrics_A_noconflict.json
+A_noconflict.image.brier,0.083,metrics_A_noconflict.json
+A_noconflict.image.brier_raw,0.088,metrics_A_noconflict.json
+A_noconflict.image.ece,0.044,metrics_A_noconflict.json
+A_noconflict.image.ece_raw,0.074,metrics_A_noconflict.json
+A_noconflict.image.auroc_repeat_mean,0.869,metrics_A_noconflict.json
+A_noconflict.image.auroc_repeat_sd,0.014,metrics_A_noconflict.json
+A_noconflict.image.within,0.856,metrics_A_noconflict.json
+A_noconflict.image.auroc_ci,0.861 to 0.945,metrics_A_noconflict.json
+A_noconflict.image.auprc_ci,0.634 to 0.841,metrics_A_noconflict.json
+A_noconflict.image.brier_ci,0.065 to 0.102,metrics_A_noconflict.json
+A_noconflict.image.within_ci,0.777 to 0.923,metrics_A_noconflict.json
+A_noconflict.image.sens,88%,metrics_A_noconflict.json
+A_noconflict.image.sens_ci,82% to 94%,metrics_A_noconflict.json
+A_noconflict.image.spec,65%,metrics_A_noconflict.json
+A_noconflict.image.spec_ci,61% to 70%,metrics_A_noconflict.json
+A_noconflict.image.slope,1.39,metrics_A_noconflict.json
+A_noconflict.concat.auroc,0.928,metrics_A_noconflict.json
+A_noconflict.concat.auprc,0.717,metrics_A_noconflict.json
+A_noconflict.concat.brier,0.079,metrics_A_noconflict.json
+A_noconflict.concat.brier_raw,0.083,metrics_A_noconflict.json
+A_noconflict.concat.ece,0.031,metrics_A_noconflict.json
+A_noconflict.concat.ece_raw,0.063,metrics_A_noconflict.json
+A_noconflict.concat.auroc_repeat_mean,0.913,metrics_A_noconflict.json
+A_noconflict.concat.auroc_repeat_sd,0.005,metrics_A_noconflict.json
+A_noconflict.concat.within,0.904,metrics_A_noconflict.json
+A_noconflict.concat.auroc_ci,0.890 to 0.960,metrics_A_noconflict.json
+A_noconflict.concat.auprc_ci,0.594 to 0.838,metrics_A_noconflict.json
+A_noconflict.concat.brier_ci,0.061 to 0.098,metrics_A_noconflict.json
+A_noconflict.concat.within_ci,0.849 to 0.948,metrics_A_noconflict.json
+A_noconflict.concat.sens,91%,metrics_A_noconflict.json
+A_noconflict.concat.sens_ci,85% to 97%,metrics_A_noconflict.json
+A_noconflict.concat.spec,73%,metrics_A_noconflict.json
+A_noconflict.concat.spec_ci,69% to 78%,metrics_A_noconflict.json
+A_noconflict.concat.slope,1.28,metrics_A_noconflict.json
+A_noconflict.gated.auroc,0.925,metrics_A_noconflict.json
+A_noconflict.gated.auprc,0.720,metrics_A_noconflict.json
+A_noconflict.gated.brier,0.081,metrics_A_noconflict.json
+A_noconflict.gated.brier_raw,0.087,metrics_A_noconflict.json
+A_noconflict.gated.ece,0.034,metrics_A_noconflict.json
+A_noconflict.gated.ece_raw,0.072,metrics_A_noconflict.json
+A_noconflict.gated.auroc_repeat_mean,0.908,metrics_A_noconflict.json
+A_noconflict.gated.auroc_repeat_sd,0.012,metrics_A_noconflict.json
+A_noconflict.gated.within,0.901,metrics_A_noconflict.json
+A_noconflict.gated.auroc_ci,0.889 to 0.957,metrics_A_noconflict.json
+A_noconflict.gated.auprc_ci,0.597 to 0.838,metrics_A_noconflict.json
+A_noconflict.gated.brier_ci,0.062 to 0.100,metrics_A_noconflict.json
+A_noconflict.gated.within_ci,0.849 to 0.943,metrics_A_noconflict.json
+A_noconflict.gated.sens,90%,metrics_A_noconflict.json
+A_noconflict.gated.sens_ci,83% to 96%,metrics_A_noconflict.json
+A_noconflict.gated.spec,72%,metrics_A_noconflict.json
+A_noconflict.gated.spec_ci,68% to 77%,metrics_A_noconflict.json
+A_noconflict.gated.slope,1.25,metrics_A_noconflict.json
+A_noconflict.cross.auroc,0.927,metrics_A_noconflict.json
+A_noconflict.cross.auprc,0.722,metrics_A_noconflict.json
+A_noconflict.cross.brier,0.080,metrics_A_noconflict.json
+A_noconflict.cross.brier_raw,0.085,metrics_A_noconflict.json
+A_noconflict.cross.ece,0.034,metrics_A_noconflict.json
+A_noconflict.cross.ece_raw,0.059,metrics_A_noconflict.json
+A_noconflict.cross.auroc_repeat_mean,0.911,metrics_A_noconflict.json
+A_noconflict.cross.auroc_repeat_sd,0.015,metrics_A_noconflict.json
+A_noconflict.cross.within,0.903,metrics_A_noconflict.json
+A_noconflict.cross.auroc_ci,0.891 to 0.957,metrics_A_noconflict.json
+A_noconflict.cross.auprc_ci,0.598 to 0.837,metrics_A_noconflict.json
+A_noconflict.cross.brier_ci,0.062 to 0.099,metrics_A_noconflict.json
+A_noconflict.cross.within_ci,0.852 to 0.943,metrics_A_noconflict.json
+A_noconflict.cross.sens,93%,metrics_A_noconflict.json
+A_noconflict.cross.sens_ci,86% to 98%,metrics_A_noconflict.json
+A_noconflict.cross.spec,71%,metrics_A_noconflict.json
+A_noconflict.cross.spec_ci,67% to 76%,metrics_A_noconflict.json
+A_noconflict.cross.slope,1.35,metrics_A_noconflict.json
+A_noconflict.late.auroc,0.932,metrics_A_noconflict.json
+A_noconflict.late.auprc,0.762,metrics_A_noconflict.json
+A_noconflict.late.brier,0.076,metrics_A_noconflict.json
+A_noconflict.late.brier_raw,0.114,metrics_A_noconflict.json
+A_noconflict.late.ece,0.037,metrics_A_noconflict.json
+A_noconflict.late.ece_raw,0.163,metrics_A_noconflict.json
+A_noconflict.late.auroc_repeat_mean,0.912,metrics_A_noconflict.json
+A_noconflict.late.auroc_repeat_sd,0.011,metrics_A_noconflict.json
+A_noconflict.late.within,0.903,metrics_A_noconflict.json
+A_noconflict.late.auroc_ci,0.897 to 0.961,metrics_A_noconflict.json
+A_noconflict.late.auprc_ci,0.650 to 0.862,metrics_A_noconflict.json
+A_noconflict.late.brier_ci,0.058 to 0.095,metrics_A_noconflict.json
+A_noconflict.late.within_ci,0.851 to 0.944,metrics_A_noconflict.json
+A_noconflict.late.sens,88%,metrics_A_noconflict.json
+A_noconflict.late.sens_ci,80% to 95%,metrics_A_noconflict.json
+A_noconflict.late.spec,80%,metrics_A_noconflict.json
+A_noconflict.late.spec_ci,76% to 84%,metrics_A_noconflict.json
+A_noconflict.late.slope,1.21,metrics_A_noconflict.json
+A_noconflict.concat-image.d,+0.021,metrics_A_noconflict.json
+A_noconflict.concat-image.da,0.021,metrics_A_noconflict.json
+A_noconflict.concat-image.ci,−0.005 to +0.050,metrics_A_noconflict.json
+A_noconflict.concat-image.p,= 0.122,metrics_A_noconflict.json
+A_noconflict.concat-image.pd,= 0.152,metrics_A_noconflict.json
+A_noconflict.concat-image.ph,= 0.244,metrics_A_noconflict.json
+A_noconflict.concat-image.wd,+0.047,metrics_A_noconflict.json
+A_noconflict.concat-image.wci,−0.002 to +0.103,metrics_A_noconflict.json
+A_noconflict.concat-image.wp,= 0.059,metrics_A_noconflict.json
+A_noconflict.gated-image.d,+0.018,metrics_A_noconflict.json
+A_noconflict.gated-image.da,0.018,metrics_A_noconflict.json
+A_noconflict.gated-image.ci,−0.008 to +0.049,metrics_A_noconflict.json
+A_noconflict.gated-image.p,= 0.195,metrics_A_noconflict.json
+A_noconflict.gated-image.pd,= 0.231,metrics_A_noconflict.json
+A_noconflict.gated-image.wd,+0.045,metrics_A_noconflict.json
+A_noconflict.gated-image.wci,−0.006 to +0.102,metrics_A_noconflict.json
+A_noconflict.gated-image.wp,= 0.084,metrics_A_noconflict.json
+A_noconflict.cross-image.d,+0.020,metrics_A_noconflict.json
+A_noconflict.cross-image.da,0.020,metrics_A_noconflict.json
+A_noconflict.cross-image.ci,−0.006 to +0.050,metrics_A_noconflict.json
+A_noconflict.cross-image.p,= 0.142,metrics_A_noconflict.json
+A_noconflict.cross-image.pd,= 0.181,metrics_A_noconflict.json
+A_noconflict.cross-image.ph,= 0.244,metrics_A_noconflict.json
+A_noconflict.cross-image.wd,+0.047,metrics_A_noconflict.json
+A_noconflict.cross-image.wci,−0.002 to +0.102,metrics_A_noconflict.json
+A_noconflict.cross-image.wp,= 0.061,metrics_A_noconflict.json
+A_noconflict.late-image.d,+0.025,metrics_A_noconflict.json
+A_noconflict.late-image.da,0.025,metrics_A_noconflict.json
+A_noconflict.late-image.ci,+0.002 to +0.052,metrics_A_noconflict.json
+A_noconflict.late-image.p,= 0.032,metrics_A_noconflict.json
+A_noconflict.late-image.pd,= 0.062,metrics_A_noconflict.json
+A_noconflict.late-image.ph,= 0.096,metrics_A_noconflict.json
+A_noconflict.late-image.wd,+0.046,metrics_A_noconflict.json
+A_noconflict.late-image.wci,−0.001 to +0.100,metrics_A_noconflict.json
+A_noconflict.late-image.wp,= 0.054,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.d,+0.056,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.da,0.056,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.ci,−0.007 to +0.116,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.p,= 0.078,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.pd,= 0.089,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.wd,+0.084,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.wci,−0.039 to +0.211,metrics_A_noconflict.json
+A_noconflict.image-meta_lr.wp,= 0.192,metrics_A_noconflict.json
+A_noconflict.gated.vs.d,+0.018,metrics_A_noconflict.json
+A_noconflict.gated.vs.da,0.018,metrics_A_noconflict.json
+A_noconflict.gated.vs.ci,−0.008 to +0.049,metrics_A_noconflict.json
+A_noconflict.gated.vs.p,= 0.195,metrics_A_noconflict.json
+A_noconflict.gated.vs.pd,= 0.231,metrics_A_noconflict.json
+A_noconflict.gated.vs.wd,+0.045,metrics_A_noconflict.json
+A_noconflict.gated.vs.wci,−0.006 to +0.102,metrics_A_noconflict.json
+A_noconflict.gated.vs.wp,= 0.084,metrics_A_noconflict.json
+A_noconflict.concat.vs.d,+0.021,metrics_A_noconflict.json
+A_noconflict.concat.vs.da,0.021,metrics_A_noconflict.json
+A_noconflict.concat.vs.ci,−0.005 to +0.050,metrics_A_noconflict.json
+A_noconflict.concat.vs.p,= 0.122,metrics_A_noconflict.json
+A_noconflict.concat.vs.pd,= 0.152,metrics_A_noconflict.json
+A_noconflict.concat.vs.ph,= 0.244,metrics_A_noconflict.json
+A_noconflict.concat.vs.wd,+0.047,metrics_A_noconflict.json
+A_noconflict.concat.vs.wci,−0.002 to +0.103,metrics_A_noconflict.json
+A_noconflict.concat.vs.wp,= 0.059,metrics_A_noconflict.json
+A_noconflict.cross.vs.d,+0.020,metrics_A_noconflict.json
+A_noconflict.cross.vs.da,0.020,metrics_A_noconflict.json
+A_noconflict.cross.vs.ci,−0.006 to +0.050,metrics_A_noconflict.json
+A_noconflict.cross.vs.p,= 0.142,metrics_A_noconflict.json
+A_noconflict.cross.vs.pd,= 0.181,metrics_A_noconflict.json
+A_noconflict.cross.vs.ph,= 0.244,metrics_A_noconflict.json
+A_noconflict.cross.vs.wd,+0.047,metrics_A_noconflict.json
+A_noconflict.cross.vs.wci,−0.002 to +0.102,metrics_A_noconflict.json
+A_noconflict.cross.vs.wp,= 0.061,metrics_A_noconflict.json
+A_noconflict.late.vs.d,+0.025,metrics_A_noconflict.json
+A_noconflict.late.vs.da,0.025,metrics_A_noconflict.json
+A_noconflict.late.vs.ci,+0.002 to +0.052,metrics_A_noconflict.json
+A_noconflict.late.vs.p,= 0.032,metrics_A_noconflict.json
+A_noconflict.late.vs.pd,= 0.062,metrics_A_noconflict.json
+A_noconflict.late.vs.ph,= 0.096,metrics_A_noconflict.json
+A_noconflict.late.vs.wd,+0.046,metrics_A_noconflict.json
+A_noconflict.late.vs.wci,−0.001 to +0.100,metrics_A_noconflict.json
+A_noconflict.late.vs.wp,= 0.054,metrics_A_noconflict.json
+A_clinagree.n,316,metrics_A_clinagree.json
+A_clinagree.pos,56,metrics_A_clinagree.json
+A_clinagree.neg,260,metrics_A_clinagree.json
+A_clinagree.single,Image only,metrics_A_clinagree.json
+A_clinagree.meta.auroc,0.877,metrics_A_clinagree.json
+A_clinagree.meta.auprc,0.552,metrics_A_clinagree.json
+A_clinagree.meta.brier,0.099,metrics_A_clinagree.json
+A_clinagree.meta.brier_raw,0.126,metrics_A_clinagree.json
+A_clinagree.meta.ece,0.031,metrics_A_clinagree.json
+A_clinagree.meta.ece_raw,0.147,metrics_A_clinagree.json
+A_clinagree.meta.auroc_repeat_mean,0.864,metrics_A_clinagree.json
+A_clinagree.meta.auroc_repeat_sd,0.018,metrics_A_clinagree.json
+A_clinagree.meta.within,0.838,metrics_A_clinagree.json
+A_clinagree.meta.auroc_ci,0.824 to 0.922,metrics_A_clinagree.json
+A_clinagree.meta.auprc_ci,0.438 to 0.698,metrics_A_clinagree.json
+A_clinagree.meta.brier_ci,0.079 to 0.119,metrics_A_clinagree.json
+A_clinagree.meta.within_ci,0.744 to 0.911,metrics_A_clinagree.json
+A_clinagree.meta.sens,91%,metrics_A_clinagree.json
+A_clinagree.meta.sens_ci,85% to 97%,metrics_A_clinagree.json
+A_clinagree.meta.spec,64%,metrics_A_clinagree.json
+A_clinagree.meta.spec_ci,59% to 70%,metrics_A_clinagree.json
+A_clinagree.meta.slope,1.20,metrics_A_clinagree.json
+A_clinagree.meta_lr.auroc,0.857,metrics_A_clinagree.json
+A_clinagree.meta_lr.auprc,0.492,metrics_A_clinagree.json
+A_clinagree.meta_lr.brier,0.104,metrics_A_clinagree.json
+A_clinagree.meta_lr.brier_raw,0.135,metrics_A_clinagree.json
+A_clinagree.meta_lr.ece,0.053,metrics_A_clinagree.json
+A_clinagree.meta_lr.ece_raw,0.163,metrics_A_clinagree.json
+A_clinagree.meta_lr.auroc_repeat_mean,0.862,metrics_A_clinagree.json
+A_clinagree.meta_lr.auroc_repeat_sd,0.003,metrics_A_clinagree.json
+A_clinagree.meta_lr.within,0.813,metrics_A_clinagree.json
+A_clinagree.meta_lr.auroc_ci,0.801 to 0.908,metrics_A_clinagree.json
+A_clinagree.meta_lr.auprc_ci,0.387 to 0.632,metrics_A_clinagree.json
+A_clinagree.meta_lr.brier_ci,0.083 to 0.125,metrics_A_clinagree.json
+A_clinagree.meta_lr.within_ci,0.710 to 0.896,metrics_A_clinagree.json
+A_clinagree.meta_lr.sens,92%,metrics_A_clinagree.json
+A_clinagree.meta_lr.sens_ci,85% to 97%,metrics_A_clinagree.json
+A_clinagree.meta_lr.spec,65%,metrics_A_clinagree.json
+A_clinagree.meta_lr.spec_ci,60% to 70%,metrics_A_clinagree.json
+A_clinagree.meta_lr.slope,1.07,metrics_A_clinagree.json
+A_clinagree.meta_gb.auroc,0.824,metrics_A_clinagree.json
+A_clinagree.meta_gb.auprc,0.436,metrics_A_clinagree.json
+A_clinagree.meta_gb.brier,0.107,metrics_A_clinagree.json
+A_clinagree.meta_gb.brier_raw,0.141,metrics_A_clinagree.json
+A_clinagree.meta_gb.ece,0.071,metrics_A_clinagree.json
+A_clinagree.meta_gb.ece_raw,0.164,metrics_A_clinagree.json
+A_clinagree.meta_gb.auroc_repeat_mean,0.829,metrics_A_clinagree.json
+A_clinagree.meta_gb.auroc_repeat_sd,0.007,metrics_A_clinagree.json
+A_clinagree.meta_gb.within,0.767,metrics_A_clinagree.json
+A_clinagree.meta_gb.auroc_ci,0.761 to 0.880,metrics_A_clinagree.json
+A_clinagree.meta_gb.auprc_ci,0.336 to 0.578,metrics_A_clinagree.json
+A_clinagree.meta_gb.brier_ci,0.087 to 0.125,metrics_A_clinagree.json
+A_clinagree.meta_gb.within_ci,0.657 to 0.856,metrics_A_clinagree.json
+A_clinagree.meta_gb.sens,90%,metrics_A_clinagree.json
+A_clinagree.meta_gb.sens_ci,82% to 97%,metrics_A_clinagree.json
+A_clinagree.meta_gb.spec,64%,metrics_A_clinagree.json
+A_clinagree.meta_gb.spec_ci,59% to 69%,metrics_A_clinagree.json
+A_clinagree.meta_gb.slope,1.08,metrics_A_clinagree.json
+A_clinagree.image.auroc,0.905,metrics_A_clinagree.json
+A_clinagree.image.auprc,0.699,metrics_A_clinagree.json
+A_clinagree.image.brier,0.086,metrics_A_clinagree.json
+A_clinagree.image.brier_raw,0.093,metrics_A_clinagree.json
+A_clinagree.image.ece,0.041,metrics_A_clinagree.json
+A_clinagree.image.ece_raw,0.075,metrics_A_clinagree.json
+A_clinagree.image.auroc_repeat_mean,0.869,metrics_A_clinagree.json
+A_clinagree.image.auroc_repeat_sd,0.014,metrics_A_clinagree.json
+A_clinagree.image.within,0.879,metrics_A_clinagree.json
+A_clinagree.image.auroc_ci,0.861 to 0.944,metrics_A_clinagree.json
+A_clinagree.image.auprc_ci,0.572 to 0.816,metrics_A_clinagree.json
+A_clinagree.image.brier_ci,0.068 to 0.106,metrics_A_clinagree.json
+A_clinagree.image.within_ci,0.815 to 0.934,metrics_A_clinagree.json
+A_clinagree.image.sens,88%,metrics_A_clinagree.json
+A_clinagree.image.sens_ci,81% to 94%,metrics_A_clinagree.json
+A_clinagree.image.spec,63%,metrics_A_clinagree.json
+A_clinagree.image.spec_ci,59% to 67%,metrics_A_clinagree.json
+A_clinagree.image.slope,1.44,metrics_A_clinagree.json
+A_clinagree.concat.auroc,0.928,metrics_A_clinagree.json
+A_clinagree.concat.auprc,0.747,metrics_A_clinagree.json
+A_clinagree.concat.brier,0.080,metrics_A_clinagree.json
+A_clinagree.concat.brier_raw,0.084,metrics_A_clinagree.json
+A_clinagree.concat.ece,0.053,metrics_A_clinagree.json
+A_clinagree.concat.ece_raw,0.062,metrics_A_clinagree.json
+A_clinagree.concat.auroc_repeat_mean,0.907,metrics_A_clinagree.json
+A_clinagree.concat.auroc_repeat_sd,0.011,metrics_A_clinagree.json
+A_clinagree.concat.within,0.927,metrics_A_clinagree.json
+A_clinagree.concat.auroc_ci,0.891 to 0.960,metrics_A_clinagree.json
+A_clinagree.concat.auprc_ci,0.641 to 0.838,metrics_A_clinagree.json
+A_clinagree.concat.brier_ci,0.061 to 0.099,metrics_A_clinagree.json
+A_clinagree.concat.within_ci,0.886 to 0.959,metrics_A_clinagree.json
+A_clinagree.concat.sens,89%,metrics_A_clinagree.json
+A_clinagree.concat.sens_ci,82% to 95%,metrics_A_clinagree.json
+A_clinagree.concat.spec,79%,metrics_A_clinagree.json
+A_clinagree.concat.spec_ci,75% to 83%,metrics_A_clinagree.json
+A_clinagree.concat.slope,1.24,metrics_A_clinagree.json
+A_clinagree.gated.auroc,0.935,metrics_A_clinagree.json
+A_clinagree.gated.auprc,0.774,metrics_A_clinagree.json
+A_clinagree.gated.brier,0.077,metrics_A_clinagree.json
+A_clinagree.gated.brier_raw,0.082,metrics_A_clinagree.json
+A_clinagree.gated.ece,0.051,metrics_A_clinagree.json
+A_clinagree.gated.ece_raw,0.059,metrics_A_clinagree.json
+A_clinagree.gated.auroc_repeat_mean,0.914,metrics_A_clinagree.json
+A_clinagree.gated.auroc_repeat_sd,0.014,metrics_A_clinagree.json
+A_clinagree.gated.within,0.929,metrics_A_clinagree.json
+A_clinagree.gated.auroc_ci,0.904 to 0.963,metrics_A_clinagree.json
+A_clinagree.gated.auprc_ci,0.672 to 0.861,metrics_A_clinagree.json
+A_clinagree.gated.brier_ci,0.059 to 0.097,metrics_A_clinagree.json
+A_clinagree.gated.within_ci,0.889 to 0.961,metrics_A_clinagree.json
+A_clinagree.gated.sens,92%,metrics_A_clinagree.json
+A_clinagree.gated.sens_ci,86% to 97%,metrics_A_clinagree.json
+A_clinagree.gated.spec,77%,metrics_A_clinagree.json
+A_clinagree.gated.spec_ci,73% to 81%,metrics_A_clinagree.json
+A_clinagree.gated.slope,1.25,metrics_A_clinagree.json
+A_clinagree.cross.auroc,0.934,metrics_A_clinagree.json
+A_clinagree.cross.auprc,0.767,metrics_A_clinagree.json
+A_clinagree.cross.brier,0.079,metrics_A_clinagree.json
+A_clinagree.cross.brier_raw,0.084,metrics_A_clinagree.json
+A_clinagree.cross.ece,0.039,metrics_A_clinagree.json
+A_clinagree.cross.ece_raw,0.059,metrics_A_clinagree.json
+A_clinagree.cross.auroc_repeat_mean,0.913,metrics_A_clinagree.json
+A_clinagree.cross.auroc_repeat_sd,0.007,metrics_A_clinagree.json
+A_clinagree.cross.within,0.927,metrics_A_clinagree.json
+A_clinagree.cross.auroc_ci,0.903 to 0.961,metrics_A_clinagree.json
+A_clinagree.cross.auprc_ci,0.662 to 0.854,metrics_A_clinagree.json
+A_clinagree.cross.brier_ci,0.061 to 0.097,metrics_A_clinagree.json
+A_clinagree.cross.within_ci,0.888 to 0.959,metrics_A_clinagree.json
+A_clinagree.cross.sens,89%,metrics_A_clinagree.json
+A_clinagree.cross.sens_ci,82% to 95%,metrics_A_clinagree.json
+A_clinagree.cross.spec,76%,metrics_A_clinagree.json
+A_clinagree.cross.spec_ci,72% to 81%,metrics_A_clinagree.json
+A_clinagree.cross.slope,1.29,metrics_A_clinagree.json
+A_clinagree.late.auroc,0.930,metrics_A_clinagree.json
+A_clinagree.late.auprc,0.741,metrics_A_clinagree.json
+A_clinagree.late.brier,0.079,metrics_A_clinagree.json
+A_clinagree.late.brier_raw,0.117,metrics_A_clinagree.json
+A_clinagree.late.ece,0.021,metrics_A_clinagree.json
+A_clinagree.late.ece_raw,0.165,metrics_A_clinagree.json
+A_clinagree.late.auroc_repeat_mean,0.914,metrics_A_clinagree.json
+A_clinagree.late.auroc_repeat_sd,0.007,metrics_A_clinagree.json
+A_clinagree.late.within,0.917,metrics_A_clinagree.json
+A_clinagree.late.auroc_ci,0.898 to 0.958,metrics_A_clinagree.json
+A_clinagree.late.auprc_ci,0.633 to 0.835,metrics_A_clinagree.json
+A_clinagree.late.brier_ci,0.061 to 0.099,metrics_A_clinagree.json
+A_clinagree.late.within_ci,0.875 to 0.950,metrics_A_clinagree.json
+A_clinagree.late.sens,90%,metrics_A_clinagree.json
+A_clinagree.late.sens_ci,84% to 96%,metrics_A_clinagree.json
+A_clinagree.late.spec,77%,metrics_A_clinagree.json
+A_clinagree.late.spec_ci,73% to 82%,metrics_A_clinagree.json
+A_clinagree.late.slope,1.20,metrics_A_clinagree.json
+A_clinagree.concat-image.d,+0.022,metrics_A_clinagree.json
+A_clinagree.concat-image.da,0.022,metrics_A_clinagree.json
+A_clinagree.concat-image.ci,−0.006 to +0.051,metrics_A_clinagree.json
+A_clinagree.concat-image.p,= 0.142,metrics_A_clinagree.json
+A_clinagree.concat-image.pd,= 0.137,metrics_A_clinagree.json
+A_clinagree.concat-image.ph,= 0.153,metrics_A_clinagree.json
+A_clinagree.concat-image.wd,+0.048,metrics_A_clinagree.json
+A_clinagree.concat-image.wci,+0.004 to +0.097,metrics_A_clinagree.json
+A_clinagree.concat-image.wp,= 0.026,metrics_A_clinagree.json
+A_clinagree.gated-image.d,+0.030,metrics_A_clinagree.json
+A_clinagree.gated-image.da,0.030,metrics_A_clinagree.json
+A_clinagree.gated-image.ci,−0.001 to +0.060,metrics_A_clinagree.json
+A_clinagree.gated-image.p,= 0.060,metrics_A_clinagree.json
+A_clinagree.gated-image.pd,= 0.058,metrics_A_clinagree.json
+A_clinagree.gated-image.wd,+0.051,metrics_A_clinagree.json
+A_clinagree.gated-image.wci,+0.002 to +0.103,metrics_A_clinagree.json
+A_clinagree.gated-image.wp,= 0.039,metrics_A_clinagree.json
+A_clinagree.cross-image.d,+0.028,metrics_A_clinagree.json
+A_clinagree.cross-image.da,0.028,metrics_A_clinagree.json
+A_clinagree.cross-image.ci,−0.002 to +0.059,metrics_A_clinagree.json
+A_clinagree.cross-image.p,= 0.066,metrics_A_clinagree.json
+A_clinagree.cross-image.pd,= 0.067,metrics_A_clinagree.json
+A_clinagree.cross-image.ph,= 0.153,metrics_A_clinagree.json
+A_clinagree.cross-image.wd,+0.048,metrics_A_clinagree.json
+A_clinagree.cross-image.wci,+0.002 to +0.099,metrics_A_clinagree.json
+A_clinagree.cross-image.wp,= 0.045,metrics_A_clinagree.json
+A_clinagree.late-image.d,+0.024,metrics_A_clinagree.json
+A_clinagree.late-image.da,0.024,metrics_A_clinagree.json
+A_clinagree.late-image.ci,+0.000 to +0.050,metrics_A_clinagree.json
+A_clinagree.late-image.p,= 0.051,metrics_A_clinagree.json
+A_clinagree.late-image.pd,= 0.055,metrics_A_clinagree.json
+A_clinagree.late-image.ph,= 0.153,metrics_A_clinagree.json
+A_clinagree.late-image.wd,+0.038,metrics_A_clinagree.json
+A_clinagree.late-image.wci,−0.001 to +0.081,metrics_A_clinagree.json
+A_clinagree.late-image.wp,= 0.065,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.d,+0.048,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.da,0.048,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.ci,−0.014 to +0.116,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.p,= 0.151,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.pd,= 0.152,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.wd,+0.066,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.wci,−0.042 to +0.191,metrics_A_clinagree.json
+A_clinagree.image-meta_lr.wp,= 0.264,metrics_A_clinagree.json
+A_clinagree.gated.vs.d,+0.030,metrics_A_clinagree.json
+A_clinagree.gated.vs.da,0.030,metrics_A_clinagree.json
+A_clinagree.gated.vs.ci,−0.001 to +0.060,metrics_A_clinagree.json
+A_clinagree.gated.vs.p,= 0.060,metrics_A_clinagree.json
+A_clinagree.gated.vs.pd,= 0.058,metrics_A_clinagree.json
+A_clinagree.gated.vs.wd,+0.051,metrics_A_clinagree.json
+A_clinagree.gated.vs.wci,+0.002 to +0.103,metrics_A_clinagree.json
+A_clinagree.gated.vs.wp,= 0.039,metrics_A_clinagree.json
+A_clinagree.concat.vs.d,+0.022,metrics_A_clinagree.json
+A_clinagree.concat.vs.da,0.022,metrics_A_clinagree.json
+A_clinagree.concat.vs.ci,−0.006 to +0.051,metrics_A_clinagree.json
+A_clinagree.concat.vs.p,= 0.142,metrics_A_clinagree.json
+A_clinagree.concat.vs.pd,= 0.137,metrics_A_clinagree.json
+A_clinagree.concat.vs.ph,= 0.153,metrics_A_clinagree.json
+A_clinagree.concat.vs.wd,+0.048,metrics_A_clinagree.json
+A_clinagree.concat.vs.wci,+0.004 to +0.097,metrics_A_clinagree.json
+A_clinagree.concat.vs.wp,= 0.026,metrics_A_clinagree.json
+A_clinagree.cross.vs.d,+0.028,metrics_A_clinagree.json
+A_clinagree.cross.vs.da,0.028,metrics_A_clinagree.json
+A_clinagree.cross.vs.ci,−0.002 to +0.059,metrics_A_clinagree.json
+A_clinagree.cross.vs.p,= 0.066,metrics_A_clinagree.json
+A_clinagree.cross.vs.pd,= 0.067,metrics_A_clinagree.json
+A_clinagree.cross.vs.ph,= 0.153,metrics_A_clinagree.json
+A_clinagree.cross.vs.wd,+0.048,metrics_A_clinagree.json
+A_clinagree.cross.vs.wci,+0.002 to +0.099,metrics_A_clinagree.json
+A_clinagree.cross.vs.wp,= 0.045,metrics_A_clinagree.json
+A_clinagree.late.vs.d,+0.024,metrics_A_clinagree.json
+A_clinagree.late.vs.da,0.024,metrics_A_clinagree.json
+A_clinagree.late.vs.ci,+0.000 to +0.050,metrics_A_clinagree.json
+A_clinagree.late.vs.p,= 0.051,metrics_A_clinagree.json
+A_clinagree.late.vs.pd,= 0.055,metrics_A_clinagree.json
+A_clinagree.late.vs.ph,= 0.153,metrics_A_clinagree.json
+A_clinagree.late.vs.wd,+0.038,metrics_A_clinagree.json
+A_clinagree.late.vs.wci,−0.001 to +0.081,metrics_A_clinagree.json
+A_clinagree.late.vs.wp,= 0.065,metrics_A_clinagree.json
+A_exif.n,307,metrics_A_exif.json
+A_exif.pos,52,metrics_A_exif.json
+A_exif.neg,255,metrics_A_exif.json
+A_exif.single,Image only,metrics_A_exif.json
+A_exif.meta.auroc,0.857,metrics_A_exif.json
+A_exif.meta.auprc,0.513,metrics_A_exif.json
+A_exif.meta.brier,0.104,metrics_A_exif.json
+A_exif.meta.brier_raw,0.134,metrics_A_exif.json
+A_exif.meta.ece,0.050,metrics_A_exif.json
+A_exif.meta.ece_raw,0.155,metrics_A_exif.json
+A_exif.meta.auroc_repeat_mean,0.858,metrics_A_exif.json
+A_exif.meta.auroc_repeat_sd,0.007,metrics_A_exif.json
+A_exif.meta.within,0.827,metrics_A_exif.json
+A_exif.meta.auroc_ci,0.798 to 0.911,metrics_A_exif.json
+A_exif.meta.auprc_ci,0.398 to 0.664,metrics_A_exif.json
+A_exif.meta.brier_ci,0.083 to 0.126,metrics_A_exif.json
+A_exif.meta.within_ci,0.724 to 0.913,metrics_A_exif.json
+A_exif.meta.sens,93%,metrics_A_exif.json
+A_exif.meta.sens_ci,87% to 99%,metrics_A_exif.json
+A_exif.meta.spec,60%,metrics_A_exif.json
+A_exif.meta.spec_ci,55% to 65%,metrics_A_exif.json
+A_exif.meta.slope,1.12,metrics_A_exif.json
+A_exif.meta_lr.auroc,0.836,metrics_A_exif.json
+A_exif.meta_lr.auprc,0.466,metrics_A_exif.json
+A_exif.meta_lr.brier,0.108,metrics_A_exif.json
+A_exif.meta_lr.brier_raw,0.140,metrics_A_exif.json
+A_exif.meta_lr.ece,0.074,metrics_A_exif.json
+A_exif.meta_lr.ece_raw,0.164,metrics_A_exif.json
+A_exif.meta_lr.auroc_repeat_mean,0.845,metrics_A_exif.json
+A_exif.meta_lr.auroc_repeat_sd,0.003,metrics_A_exif.json
+A_exif.meta_lr.within,0.805,metrics_A_exif.json
+A_exif.meta_lr.auroc_ci,0.774 to 0.894,metrics_A_exif.json
+A_exif.meta_lr.auprc_ci,0.353 to 0.610,metrics_A_exif.json
+A_exif.meta_lr.brier_ci,0.085 to 0.132,metrics_A_exif.json
+A_exif.meta_lr.within_ci,0.695 to 0.892,metrics_A_exif.json
+A_exif.meta_lr.sens,93%,metrics_A_exif.json
+A_exif.meta_lr.sens_ci,86% to 98%,metrics_A_exif.json
+A_exif.meta_lr.spec,56%,metrics_A_exif.json
+A_exif.meta_lr.spec_ci,51% to 61%,metrics_A_exif.json
+A_exif.meta_lr.slope,1.02,metrics_A_exif.json
+A_exif.meta_gb.auroc,0.830,metrics_A_exif.json
+A_exif.meta_gb.auprc,0.461,metrics_A_exif.json
+A_exif.meta_gb.brier,0.104,metrics_A_exif.json
+A_exif.meta_gb.brier_raw,0.139,metrics_A_exif.json
+A_exif.meta_gb.ece,0.062,metrics_A_exif.json
+A_exif.meta_gb.ece_raw,0.168,metrics_A_exif.json
+A_exif.meta_gb.auroc_repeat_mean,0.830,metrics_A_exif.json
+A_exif.meta_gb.auroc_repeat_sd,0.011,metrics_A_exif.json
+A_exif.meta_gb.within,0.792,metrics_A_exif.json
+A_exif.meta_gb.auroc_ci,0.760 to 0.894,metrics_A_exif.json
+A_exif.meta_gb.auprc_ci,0.353 to 0.607,metrics_A_exif.json
+A_exif.meta_gb.brier_ci,0.084 to 0.126,metrics_A_exif.json
+A_exif.meta_gb.within_ci,0.678 to 0.888,metrics_A_exif.json
+A_exif.meta_gb.sens,92%,metrics_A_exif.json
+A_exif.meta_gb.sens_ci,85% to 98%,metrics_A_exif.json
+A_exif.meta_gb.spec,52%,metrics_A_exif.json
+A_exif.meta_gb.spec_ci,48% to 56%,metrics_A_exif.json
+A_exif.meta_gb.slope,1.08,metrics_A_exif.json
+A_exif.image.auroc,0.883,metrics_A_exif.json
+A_exif.image.auprc,0.639,metrics_A_exif.json
+A_exif.image.brier,0.092,metrics_A_exif.json
+A_exif.image.brier_raw,0.098,metrics_A_exif.json
+A_exif.image.ece,0.024,metrics_A_exif.json
+A_exif.image.ece_raw,0.063,metrics_A_exif.json
+A_exif.image.auroc_repeat_mean,0.848,metrics_A_exif.json
+A_exif.image.auroc_repeat_sd,0.003,metrics_A_exif.json
+A_exif.image.within,0.863,metrics_A_exif.json
+A_exif.image.auroc_ci,0.831 to 0.924,metrics_A_exif.json
+A_exif.image.auprc_ci,0.502 to 0.764,metrics_A_exif.json
+A_exif.image.brier_ci,0.073 to 0.114,metrics_A_exif.json
+A_exif.image.within_ci,0.802 to 0.914,metrics_A_exif.json
+A_exif.image.sens,87%,metrics_A_exif.json
+A_exif.image.sens_ci,80% to 92%,metrics_A_exif.json
+A_exif.image.spec,65%,metrics_A_exif.json
+A_exif.image.spec_ci,60% to 69%,metrics_A_exif.json
+A_exif.image.slope,1.24,metrics_A_exif.json
+A_exif.concat.auroc,0.923,metrics_A_exif.json
+A_exif.concat.auprc,0.691,metrics_A_exif.json
+A_exif.concat.brier,0.083,metrics_A_exif.json
+A_exif.concat.brier_raw,0.085,metrics_A_exif.json
+A_exif.concat.ece,0.040,metrics_A_exif.json
+A_exif.concat.ece_raw,0.050,metrics_A_exif.json
+A_exif.concat.auroc_repeat_mean,0.908,metrics_A_exif.json
+A_exif.concat.auroc_repeat_sd,0.014,metrics_A_exif.json
+A_exif.concat.within,0.923,metrics_A_exif.json
+A_exif.concat.auroc_ci,0.885 to 0.954,metrics_A_exif.json
+A_exif.concat.auprc_ci,0.575 to 0.809,metrics_A_exif.json
+A_exif.concat.brier_ci,0.064 to 0.104,metrics_A_exif.json
+A_exif.concat.within_ci,0.884 to 0.955,metrics_A_exif.json
+A_exif.concat.sens,86%,metrics_A_exif.json
+A_exif.concat.sens_ci,78% to 93%,metrics_A_exif.json
+A_exif.concat.spec,80%,metrics_A_exif.json
+A_exif.concat.spec_ci,76% to 84%,metrics_A_exif.json
+A_exif.concat.slope,1.14,metrics_A_exif.json
+A_exif.gated.auroc,0.928,metrics_A_exif.json
+A_exif.gated.auprc,0.712,metrics_A_exif.json
+A_exif.gated.brier,0.080,metrics_A_exif.json
+A_exif.gated.brier_raw,0.083,metrics_A_exif.json
+A_exif.gated.ece,0.029,metrics_A_exif.json
+A_exif.gated.ece_raw,0.053,metrics_A_exif.json
+A_exif.gated.auroc_repeat_mean,0.910,metrics_A_exif.json
+A_exif.gated.auroc_repeat_sd,0.015,metrics_A_exif.json
+A_exif.gated.within,0.926,metrics_A_exif.json
+A_exif.gated.auroc_ci,0.894 to 0.959,metrics_A_exif.json
+A_exif.gated.auprc_ci,0.595 to 0.828,metrics_A_exif.json
+A_exif.gated.brier_ci,0.061 to 0.101,metrics_A_exif.json
+A_exif.gated.within_ci,0.889 to 0.957,metrics_A_exif.json
+A_exif.gated.sens,87%,metrics_A_exif.json
+A_exif.gated.sens_ci,78% to 93%,metrics_A_exif.json
+A_exif.gated.spec,78%,metrics_A_exif.json
+A_exif.gated.spec_ci,74% to 82%,metrics_A_exif.json
+A_exif.gated.slope,1.18,metrics_A_exif.json
+A_exif.cross.auroc,0.923,metrics_A_exif.json
+A_exif.cross.auprc,0.693,metrics_A_exif.json
+A_exif.cross.brier,0.083,metrics_A_exif.json
+A_exif.cross.brier_raw,0.088,metrics_A_exif.json
+A_exif.cross.ece,0.034,metrics_A_exif.json
+A_exif.cross.ece_raw,0.053,metrics_A_exif.json
+A_exif.cross.auroc_repeat_mean,0.906,metrics_A_exif.json
+A_exif.cross.auroc_repeat_sd,0.013,metrics_A_exif.json
+A_exif.cross.within,0.922,metrics_A_exif.json
+A_exif.cross.auroc_ci,0.888 to 0.954,metrics_A_exif.json
+A_exif.cross.auprc_ci,0.579 to 0.815,metrics_A_exif.json
+A_exif.cross.brier_ci,0.064 to 0.104,metrics_A_exif.json
+A_exif.cross.within_ci,0.883 to 0.953,metrics_A_exif.json
+A_exif.cross.sens,89%,metrics_A_exif.json
+A_exif.cross.sens_ci,82% to 95%,metrics_A_exif.json
+A_exif.cross.spec,78%,metrics_A_exif.json
+A_exif.cross.spec_ci,74% to 82%,metrics_A_exif.json
+A_exif.cross.slope,1.16,metrics_A_exif.json
+A_exif.late.auroc,0.916,metrics_A_exif.json
+A_exif.late.auprc,0.675,metrics_A_exif.json
+A_exif.late.brier,0.086,metrics_A_exif.json
+A_exif.late.brier_raw,0.121,metrics_A_exif.json
+A_exif.late.ece,0.034,metrics_A_exif.json
+A_exif.late.ece_raw,0.162,metrics_A_exif.json
+A_exif.late.auroc_repeat_mean,0.901,metrics_A_exif.json
+A_exif.late.auroc_repeat_sd,0.007,metrics_A_exif.json
+A_exif.late.within,0.911,metrics_A_exif.json
+A_exif.late.auroc_ci,0.879 to 0.947,metrics_A_exif.json
+A_exif.late.auprc_ci,0.547 to 0.798,metrics_A_exif.json
+A_exif.late.brier_ci,0.067 to 0.108,metrics_A_exif.json
+A_exif.late.within_ci,0.870 to 0.945,metrics_A_exif.json
+A_exif.late.sens,85%,metrics_A_exif.json
+A_exif.late.sens_ci,77% to 92%,metrics_A_exif.json
+A_exif.late.spec,78%,metrics_A_exif.json
+A_exif.late.spec_ci,74% to 82%,metrics_A_exif.json
+A_exif.late.slope,1.07,metrics_A_exif.json
+A_exif.concat-image.d,+0.040,metrics_A_exif.json
+A_exif.concat-image.da,0.040,metrics_A_exif.json
+A_exif.concat-image.ci,+0.009 to +0.076,metrics_A_exif.json
+A_exif.concat-image.p,= 0.018,metrics_A_exif.json
+A_exif.concat-image.pd,= 0.019,metrics_A_exif.json
+A_exif.concat-image.ph,= 0.054,metrics_A_exif.json
+A_exif.concat-image.wd,+0.060,metrics_A_exif.json
+A_exif.concat-image.wci,+0.015 to +0.110,metrics_A_exif.json
+A_exif.concat-image.wp,= 0.010,metrics_A_exif.json
+A_exif.gated-image.d,+0.046,metrics_A_exif.json
+A_exif.gated-image.da,0.046,metrics_A_exif.json
+A_exif.gated-image.ci,+0.013 to +0.083,metrics_A_exif.json
+A_exif.gated-image.p,= 0.006,metrics_A_exif.json
+A_exif.gated-image.pd,= 0.010,metrics_A_exif.json
+A_exif.gated-image.wd,+0.063,metrics_A_exif.json
+A_exif.gated-image.wci,+0.016 to +0.115,metrics_A_exif.json
+A_exif.gated-image.wp,= 0.008,metrics_A_exif.json
+A_exif.cross-image.d,+0.041,metrics_A_exif.json
+A_exif.cross-image.da,0.041,metrics_A_exif.json
+A_exif.cross-image.ci,+0.009 to +0.078,metrics_A_exif.json
+A_exif.cross-image.p,= 0.018,metrics_A_exif.json
+A_exif.cross-image.pd,= 0.018,metrics_A_exif.json
+A_exif.cross-image.ph,= 0.054,metrics_A_exif.json
+A_exif.cross-image.wd,+0.058,metrics_A_exif.json
+A_exif.cross-image.wci,+0.012 to +0.109,metrics_A_exif.json
+A_exif.cross-image.wp,= 0.018,metrics_A_exif.json
+A_exif.late-image.d,+0.033,metrics_A_exif.json
+A_exif.late-image.da,0.033,metrics_A_exif.json
+A_exif.late-image.ci,+0.006 to +0.065,metrics_A_exif.json
+A_exif.late-image.p,= 0.019,metrics_A_exif.json
+A_exif.late-image.pd,= 0.022,metrics_A_exif.json
+A_exif.late-image.ph,= 0.054,metrics_A_exif.json
+A_exif.late-image.wd,+0.048,metrics_A_exif.json
+A_exif.late-image.wci,+0.008 to +0.091,metrics_A_exif.json
+A_exif.late-image.wp,= 0.020,metrics_A_exif.json
+A_exif.image-meta_lr.d,+0.047,metrics_A_exif.json
+A_exif.image-meta_lr.da,0.047,metrics_A_exif.json
+A_exif.image-meta_lr.ci,−0.026 to +0.118,metrics_A_exif.json
+A_exif.image-meta_lr.p,= 0.217,metrics_A_exif.json
+A_exif.image-meta_lr.pd,= 0.199,metrics_A_exif.json
+A_exif.image-meta_lr.wd,+0.059,metrics_A_exif.json
+A_exif.image-meta_lr.wci,−0.057 to +0.187,metrics_A_exif.json
+A_exif.image-meta_lr.wp,= 0.354,metrics_A_exif.json
+A_exif.gated.vs.d,+0.046,metrics_A_exif.json
+A_exif.gated.vs.da,0.046,metrics_A_exif.json
+A_exif.gated.vs.ci,+0.013 to +0.083,metrics_A_exif.json
+A_exif.gated.vs.p,= 0.006,metrics_A_exif.json
+A_exif.gated.vs.pd,= 0.010,metrics_A_exif.json
+A_exif.gated.vs.wd,+0.063,metrics_A_exif.json
+A_exif.gated.vs.wci,+0.016 to +0.115,metrics_A_exif.json
+A_exif.gated.vs.wp,= 0.008,metrics_A_exif.json
+A_exif.concat.vs.d,+0.040,metrics_A_exif.json
+A_exif.concat.vs.da,0.040,metrics_A_exif.json
+A_exif.concat.vs.ci,+0.009 to +0.076,metrics_A_exif.json
+A_exif.concat.vs.p,= 0.018,metrics_A_exif.json
+A_exif.concat.vs.pd,= 0.019,metrics_A_exif.json
+A_exif.concat.vs.ph,= 0.054,metrics_A_exif.json
+A_exif.concat.vs.wd,+0.060,metrics_A_exif.json
+A_exif.concat.vs.wci,+0.015 to +0.110,metrics_A_exif.json
+A_exif.concat.vs.wp,= 0.010,metrics_A_exif.json
+A_exif.cross.vs.d,+0.041,metrics_A_exif.json
+A_exif.cross.vs.da,0.041,metrics_A_exif.json
+A_exif.cross.vs.ci,+0.009 to +0.078,metrics_A_exif.json
+A_exif.cross.vs.p,= 0.018,metrics_A_exif.json
+A_exif.cross.vs.pd,= 0.018,metrics_A_exif.json
+A_exif.cross.vs.ph,= 0.054,metrics_A_exif.json
+A_exif.cross.vs.wd,+0.058,metrics_A_exif.json
+A_exif.cross.vs.wci,+0.012 to +0.109,metrics_A_exif.json
+A_exif.cross.vs.wp,= 0.018,metrics_A_exif.json
+A_exif.late.vs.d,+0.033,metrics_A_exif.json
+A_exif.late.vs.da,0.033,metrics_A_exif.json
+A_exif.late.vs.ci,+0.006 to +0.065,metrics_A_exif.json
+A_exif.late.vs.p,= 0.019,metrics_A_exif.json
+A_exif.late.vs.pd,= 0.022,metrics_A_exif.json
+A_exif.late.vs.ph,= 0.054,metrics_A_exif.json
+A_exif.late.vs.wd,+0.048,metrics_A_exif.json
+A_exif.late.vs.wci,+0.008 to +0.091,metrics_A_exif.json
+A_exif.late.vs.wp,= 0.020,metrics_A_exif.json
+I.opmd_image_split,0.964,image_level_and_shortcuts.json
+I.opmd_image_split.ci,0.949 to 0.975,image_level_and_shortcuts.json
+I.opmd_image_split.n,2388,image_level_and_shortcuts.json
+I.opmd_image_split.pos,121,image_level_and_shortcuts.json
+I.opmd_patient_split,0.954,image_level_and_shortcuts.json
+I.opmd_patient_split.ci,0.936 to 0.969,image_level_and_shortcuts.json
+I.opmd_patient_split.n,2388,image_level_and_shortcuts.json
+I.opmd_patient_split.pos,121,image_level_and_shortcuts.json
+I.opmd_inflation,+0.009,image_level_and_shortcuts.json
+I.opmd_inflation.ci,+0.004 to +0.015,image_level_and_shortcuts.json
+I.abnormal_image_split,0.914,image_level_and_shortcuts.json
+I.abnormal_image_split.ci,0.897 to 0.930,image_level_and_shortcuts.json
+I.abnormal_image_split.n,2388,image_level_and_shortcuts.json
+I.abnormal_image_split.pos,294,image_level_and_shortcuts.json
+I.abnormal_patient_split,0.913,image_level_and_shortcuts.json
+I.abnormal_patient_split.ci,0.896 to 0.929,image_level_and_shortcuts.json
+I.abnormal_patient_split.n,2388,image_level_and_shortcuts.json
+I.abnormal_patient_split.pos,294,image_level_and_shortcuts.json
+I.abnormal_inflation,+0.001,image_level_and_shortcuts.json
+I.abnormal_inflation.ci,−0.002 to +0.004,image_level_and_shortcuts.json
+I.opmd_site_only,0.842,image_level_and_shortcuts.json
+I.opmd_site_only.ci,0.800 to 0.874,image_level_and_shortcuts.json
+I.opmd_site_only.n,2388,image_level_and_shortcuts.json
+I.opmd_site_only.pos,121,image_level_and_shortcuts.json
+I.buccal_image,0.910,image_level_and_shortcuts.json
+I.buccal_image.ci,0.877 to 0.942,image_level_and_shortcuts.json
+I.buccal_image.n,631,image_level_and_shortcuts.json
+I.buccal_image.pos,109,image_level_and_shortcuts.json
+I.buccal_meta,0.835,image_level_and_shortcuts.json
+I.buccal_meta.ci,0.784 to 0.880,image_level_and_shortcuts.json
+I.buccal_meta.n,631,image_level_and_shortcuts.json
+I.buccal_meta.pos,109,image_level_and_shortcuts.json
+I.buccal_fusion,0.922,image_level_and_shortcuts.json
+I.buccal_fusion.ci,0.892 to 0.949,image_level_and_shortcuts.json
+I.buccal_fusion.n,631,image_level_and_shortcuts.json
+I.buccal_fusion.pos,109,image_level_and_shortcuts.json
+I.buccal_fusion_minus_image,+0.012,image_level_and_shortcuts.json
+I.buccal_fusion_minus_image.ci,−0.012 to +0.035,image_level_and_shortcuts.json
+I.buccal_fusion_minus_image.p,= 0.342,image_level_and_shortcuts.json
+I.patient_view_counts_only,0.601,image_level_and_shortcuts.json
+I.patient_view_counts_only.ci,0.508 to 0.687,image_level_and_shortcuts.json
+I.patient_view_counts_only.n,325,image_level_and_shortcuts.json
+I.patient_view_counts_only.pos,64,image_level_and_shortcuts.json
+SB.image_count,0.431,shortcuts_B.json
+SB.image_count.ci,0.291 to 0.578,shortcuts_B.json
+SB.colour,0.751,shortcuts_B.json
+SB.colour.ci,0.625 to 0.867,shortcuts_B.json
+flow.images_released,2469,studyA_cohort_flow.json
+flow.excluded_no_patient_id,20,studyA_cohort_flow.json
+flow.excluded_unlinked_images,33,studyA_cohort_flow.json
+flow.duplicate_files_removed,27,studyA_cohort_flow.json
+flow.near_duplicates_removed,1,studyA_cohort_flow.json
+flow.images_final,2388,studyA_cohort_flow.json
+flow.patients_final,325,studyA_cohort_flow.json
+flow.patients_opmd,64,studyA_cohort_flow.json
+flow.normal,2094,studyA_cohort_flow.json
+flow.variation,173,studyA_cohort_flow.json
+flow.opmd,121,studyA_cohort_flow.json
+site.ranipet.n,267,data/processed/smartom/patients.csv
+site.ranipet.pos,26,data/processed/smartom/patients.csv
+site.ranipet.pct,10%,data/processed/smartom/patients.csv
+site.camps.n,58,data/processed/smartom/patients.csv
+site.camps.pos,38,data/processed/smartom/patients.csv
+site.camps.pct,66%,data/processed/smartom/patients.csv
+A.imgs_per_patient,7.3,data/processed/smartom/patients.csv
+A.clinagree_all,316,data/processed/smartom/patients.csv
+or.A.age.pos,47.3 ± 13.9,extras.json
+or.A.age.pospct,47.3,extras.json
+or.A.age.neg,43.6 ± 15.1,extras.json
+or.A.age.negpct,43.6,extras.json
+or.A.male.pos,56/64 (88),extras.json
+or.A.male.pospct,88%,extras.json
+or.A.male.neg,117/261 (45),extras.json
+or.A.male.negpct,45%,extras.json
+or.A.male,8.2,extras.json
+or.A.male.ci,3.8 to 17.5,extras.json
+or.A.smoking.pos,23/64 (36),extras.json
+or.A.smoking.pospct,36%,extras.json
+or.A.smoking.neg,18/261 (7),extras.json
+or.A.smoking.negpct,7%,extras.json
+or.A.smoking,7.5,extras.json
+or.A.smoking.ci,3.7 to 14.9,extras.json
+or.A.smoking_years.pos,3.6 ± 6.9,extras.json
+or.A.smoking_years.pospct,3.6,extras.json
+or.A.smoking_years.neg,0.7 ± 3.8,extras.json
+or.A.smoking_years.negpct,0.7,extras.json
+or.A.chewing.pos,34/64 (53),extras.json
+or.A.chewing.pospct,53%,extras.json
+or.A.chewing.neg,26/261 (10),extras.json
+or.A.chewing.negpct,10%,extras.json
+or.A.chewing,10.1,extras.json
+or.A.chewing.ci,5.3 to 18.9,extras.json
+or.A.chewing_years.pos,4.2 ± 6.9,extras.json
+or.A.chewing_years.pospct,4.2,extras.json
+or.A.chewing_years.neg,0.5 ± 2.2,extras.json
+or.A.chewing_years.negpct,0.5,extras.json
+or.A.arecanut.pos,8/64 (12),extras.json
+or.A.arecanut.pospct,12%,extras.json
+or.A.arecanut.neg,3/261 (1),extras.json
+or.A.arecanut.negpct,1%,extras.json
+or.A.arecanut,11.1,extras.json
+or.A.arecanut.ci,3.1 to 39.9,extras.json
+or.A.arecanut_years.pos,1.4 ± 5.8,extras.json
+or.A.arecanut_years.pospct,1.4,extras.json
+or.A.arecanut_years.neg,0.1 ± 1.1,extras.json
+or.A.arecanut_years.negpct,0.1,extras.json
+or.A.alcohol.pos,11/64 (17),extras.json
+or.A.alcohol.pospct,17%,extras.json
+or.A.alcohol.neg,12/261 (5),extras.json
+or.A.alcohol.negpct,5%,extras.json
+or.A.alcohol,4.3,extras.json
+or.A.alcohol.ci,1.8 to 10.1,extras.json
+or.A.alcohol_years.pos,1.7 ± 5.0,extras.json
+or.A.alcohol_years.pospct,1.7,extras.json
+or.A.alcohol_years.neg,0.6 ± 2.9,extras.json
+or.A.alcohol_years.negpct,0.6,extras.json
+or.A.any_habit.pos,56/64 (88),extras.json
+or.A.any_habit.pospct,88%,extras.json
+or.A.any_habit.neg,47/261 (18),extras.json
+or.A.any_habit.negpct,18%,extras.json
+or.A.any_habit,30.0,extras.json
+or.A.any_habit.ci,13.7 to 65.9,extras.json
+or.A.diabetes.pos,9/64 (14),extras.json
+or.A.diabetes.pospct,14%,extras.json
+or.A.diabetes.neg,34/261 (13),extras.json
+or.A.diabetes.negpct,13%,extras.json
+or.A.diabetes,1.1,extras.json
+or.A.diabetes.ci,0.5 to 2.5,extras.json
+or.A.hypertension.pos,10/64 (16),extras.json
+or.A.hypertension.pospct,16%,extras.json
+or.A.hypertension.neg,39/261 (15),extras.json
+or.A.hypertension.negpct,15%,extras.json
+or.A.hypertension,1.1,extras.json
+or.A.hypertension.ci,0.5 to 2.3,extras.json
+or.B.age_group.pos,1.6 ± 0.6,extras.json
+or.B.age_group.pospct,1.6,extras.json
+or.B.age_group.neg,1.3 ± 0.6,extras.json
+or.B.age_group.negpct,1.3,extras.json
+or.B.male.pos,20/29 (69),extras.json
+or.B.male.pospct,69%,extras.json
+or.B.male.neg,21/48 (44),extras.json
+or.B.male.negpct,44%,extras.json
+or.B.male,2.8,extras.json
+or.B.male.ci,1.1 to 7.2,extras.json
+or.B.tobacco.pos,12/16 (75),extras.json
+or.B.tobacco.pospct,75%,extras.json
+or.B.tobacco.neg,11/21 (52),extras.json
+or.B.tobacco.negpct,52%,extras.json
+or.B.tobacco,2.5,extras.json
+or.B.tobacco.ci,0.6 to 9.9,extras.json
+or.B.alcohol.pos,9/16 (56),extras.json
+or.B.alcohol.pospct,56%,extras.json
+or.B.alcohol.neg,10/21 (48),extras.json
+or.B.alcohol.negpct,48%,extras.json
+or.B.alcohol,1.4,extras.json
+or.B.alcohol.ci,0.4 to 4.9,extras.json
+or.B.sun.pos,6/15 (40),extras.json
+or.B.sun.pospct,40%,extras.json
+or.B.sun.neg,6/18 (33),extras.json
+or.B.sun.negpct,33%,extras.json
+or.B.sun,1.3,extras.json
+or.B.sun.ci,0.3 to 5.2,extras.json
+or.B.habits_missing.pos,13/29 (45),extras.json
+or.B.habits_missing.pospct,45%,extras.json
+or.B.habits_missing.neg,27/48 (56),extras.json
+or.B.habits_missing.negpct,56%,extras.json
+or.B.habits_missing,0.6,extras.json
+or.B.habits_missing.ci,0.3 to 1.6,extras.json
+or.B.skin_white.pos,14/29 (48),extras.json
+or.B.skin_white.pospct,48%,extras.json
+or.B.skin_white.neg,15/48 (31),extras.json
+or.B.skin_white.negpct,31%,extras.json
+or.B.skin_white,2.0,extras.json
+or.B.skin_white.ci,0.8 to 5.2,extras.json
+or.B.skin_black.pos,1/29 (3),extras.json
+or.B.skin_black.pospct,3%,extras.json
+or.B.skin_black.neg,8/48 (17),extras.json
+or.B.skin_black.negpct,17%,extras.json
+or.B.skin_black,0.3,extras.json
+or.B.skin_black.ci,0.0 to 1.5,extras.json
+or.B.skin_brown.pos,4/29 (14),extras.json
+or.B.skin_brown.pospct,14%,extras.json
+or.B.skin_brown.neg,2/48 (4),extras.json
+or.B.skin_brown.negpct,4%,extras.json
+or.B.skin_brown,3.3,extras.json
+or.B.skin_brown.ci,0.6 to 16.6,extras.json
+or.B.skin_missing.pos,10/29 (34),extras.json
+or.B.skin_missing.pospct,34%,extras.json
+or.B.skin_missing.neg,23/48 (48),extras.json
+or.B.skin_missing.negpct,48%,extras.json
+or.B.skin_missing,0.6,extras.json
+or.B.skin_missing.ci,0.2 to 1.5,extras.json
+or.B.site_buccal_mucosa.pos,0/29 (0),extras.json
+or.B.site_buccal_mucosa.pospct,0%,extras.json
+or.B.site_buccal_mucosa.neg,10/48 (21),extras.json
+or.B.site_buccal_mucosa.negpct,21%,extras.json
+or.B.site_buccal_mucosa,0.1,extras.json
+or.B.site_buccal_mucosa.ci,0.0 to 1.1,extras.json
+or.B.site_floor_of_mouth.pos,7/29 (24),extras.json
+or.B.site_floor_of_mouth.pospct,24%,extras.json
+or.B.site_floor_of_mouth.neg,2/48 (4),extras.json
+or.B.site_floor_of_mouth.negpct,4%,extras.json
+or.B.site_floor_of_mouth,6.2,extras.json
+or.B.site_floor_of_mouth.ci,1.4 to 28.3,extras.json
+or.B.site_gingiva.pos,2/29 (7),extras.json
+or.B.site_gingiva.pospct,7%,extras.json
+or.B.site_gingiva.neg,13/48 (27),extras.json
+or.B.site_gingiva.negpct,27%,extras.json
+or.B.site_gingiva,0.2,extras.json
+or.B.site_gingiva.ci,0.1 to 1.0,extras.json
+or.B.site_lip.pos,2/29 (7),extras.json
+or.B.site_lip.pospct,7%,extras.json
+or.B.site_lip.neg,6/48 (12),extras.json
+or.B.site_lip.negpct,12%,extras.json
+or.B.site_lip,0.6,extras.json
+or.B.site_lip.ci,0.1 to 2.8,extras.json
+or.B.site_palate.pos,2/29 (7),extras.json
+or.B.site_palate.pospct,7%,extras.json
+or.B.site_palate.neg,3/48 (6),extras.json
+or.B.site_palate.negpct,6%,extras.json
+or.B.site_palate,1.2,extras.json
+or.B.site_palate.ci,0.2 to 6.4,extras.json
+or.B.site_tongue.pos,16/29 (55),extras.json
+or.B.site_tongue.pospct,55%,extras.json
+or.B.site_tongue.neg,14/48 (29),extras.json
+or.B.site_tongue.negpct,29%,extras.json
+or.B.site_tongue,2.9,extras.json
+or.B.site_tongue.ci,1.1 to 7.5,extras.json
+or.B.size_cm.pos,2.2 ± 1.4,extras.json
+or.B.size_cm.pospct,2.2,extras.json
+or.B.size_cm.neg,1.6 ± 1.3,extras.json
+or.B.size_cm.negpct,1.6,extras.json
+att.lb.opmd,0.258,extras.json
+att.lb.other,0.213,extras.json
+att.rb.opmd,0.272,extras.json
+att.rb.other,0.230,extras.json
+att.buccal.opmd,53%,extras.json
+att.buccal.other,44%,extras.json
+gate.opmd,0.61,extras.json
+gate.other,0.54,extras.json
+C.A.joint.full,0.925,metrics_C.json
+C.A.joint.full.ci,0.892 to 0.955,metrics_C.json
+C.A.joint.no_metadata,0.892,metrics_C.json
+C.A.joint.no_metadata.ci,0.849 to 0.933,metrics_C.json
+C.A.joint.no_images,0.816,metrics_C.json
+C.A.joint.no_images.ci,0.752 to 0.876,metrics_C.json
+C.A.separate.full,0.922,metrics_C.json
+C.A.separate.full.ci,0.887 to 0.953,metrics_C.json
+C.A.separate.no_metadata,0.880,metrics_C.json
+C.A.separate.no_metadata.ci,0.835 to 0.925,metrics_C.json
+C.A.separate.no_images,0.814,metrics_C.json
+C.A.separate.no_images.ci,0.749 to 0.876,metrics_C.json
+C.A.joint_dropout.full,0.919,metrics_C.json
+C.A.joint_dropout.full.ci,0.881 to 0.954,metrics_C.json
+C.A.joint_dropout.no_metadata,0.897,metrics_C.json
+C.A.joint_dropout.no_metadata.ci,0.851 to 0.938,metrics_C.json
+C.A.joint_dropout.no_images,0.834,metrics_C.json
+C.A.joint_dropout.no_images.ci,0.772 to 0.888,metrics_C.json
+C.A.separate_dropout.full,0.917,metrics_C.json
+C.A.separate_dropout.full.ci,0.879 to 0.952,metrics_C.json
+C.A.separate_dropout.no_metadata,0.894,metrics_C.json
+C.A.separate_dropout.no_metadata.ci,0.848 to 0.936,metrics_C.json
+C.A.separate_dropout.no_images,0.822,metrics_C.json
+C.A.separate_dropout.no_images.ci,0.756 to 0.880,metrics_C.json
+C.A.joint_minus_separate.d,+0.003,metrics_C.json
+C.A.joint_minus_separate.ci,−0.003 to +0.010,metrics_C.json
+C.A.joint_minus_separate.p,= 0.299,metrics_C.json
+C.A.joint_minus_separate_dropout.d,+0.002,metrics_C.json
+C.A.joint_minus_separate_dropout.ci,−0.006 to +0.010,metrics_C.json
+C.A.joint_minus_separate_dropout.p,= 0.592,metrics_C.json
+C.B.joint.full,0.905,metrics_C.json
+C.B.joint.full.ci,0.823 to 0.976,metrics_C.json
+C.B.joint.no_metadata,0.920,metrics_C.json
+C.B.joint.no_metadata.ci,0.841 to 0.984,metrics_C.json
+C.B.joint.no_images,0.555,metrics_C.json
+C.B.joint.no_images.ci,0.388 to 0.716,metrics_C.json
+C.B.separate.full,0.904,metrics_C.json
+C.B.separate.full.ci,0.821 to 0.975,metrics_C.json
+C.B.separate.no_metadata,0.917,metrics_C.json
+C.B.separate.no_metadata.ci,0.843 to 0.978,metrics_C.json
+C.B.separate.no_images,0.430,metrics_C.json
+C.B.separate.no_images.ci,0.294 to 0.582,metrics_C.json
+C.B.joint_dropout.full,0.886,metrics_C.json
+C.B.joint_dropout.full.ci,0.792 to 0.961,metrics_C.json
+C.B.joint_dropout.no_metadata,0.932,metrics_C.json
+C.B.joint_dropout.no_metadata.ci,0.865 to 0.983,metrics_C.json
+C.B.joint_dropout.no_images,0.564,metrics_C.json
+C.B.joint_dropout.no_images.ci,0.409 to 0.720,metrics_C.json
+C.B.separate_dropout.full,0.853,metrics_C.json
+C.B.separate_dropout.full.ci,0.745 to 0.948,metrics_C.json
+C.B.separate_dropout.no_metadata,0.921,metrics_C.json
+C.B.separate_dropout.no_metadata.ci,0.849 to 0.978,metrics_C.json
+C.B.separate_dropout.no_images,0.570,metrics_C.json
+C.B.separate_dropout.no_images.ci,0.412 to 0.728,metrics_C.json
+C.B.joint_minus_separate.d,+0.001,metrics_C.json
+C.B.joint_minus_separate.ci,−0.012 to +0.014,metrics_C.json
+C.B.joint_minus_separate.p,= 0.884,metrics_C.json
+C.B.joint_minus_separate_dropout.d,+0.032,metrics_C.json
+C.B.joint_minus_separate_dropout.ci,+0.005 to +0.069,metrics_C.json
+C.B.joint_minus_separate_dropout.p,= 0.013,metrics_C.json
+R3.single,Image only,metrics_B_3class.json
+R3.meta.macro_auroc,0.546,metrics_B_3class.json
+R3.meta.macro_auroc.ci,0.450 to 0.643,metrics_B_3class.json
+R3.meta.auroc_nodysplasia,0.649,metrics_B_3class.json
+R3.meta.auroc_nodysplasia.ci,0.514 to 0.817,metrics_B_3class.json
+R3.meta.auroc_dysplasia,0.398,metrics_B_3class.json
+R3.meta.auroc_dysplasia.ci,0.241 to 0.554,metrics_B_3class.json
+R3.meta.auroc_oscc,0.591,metrics_B_3class.json
+R3.meta.auroc_oscc.ci,0.433 to 0.737,metrics_B_3class.json
+R3.meta.balanced_accuracy,0.409,metrics_B_3class.json
+R3.meta.balanced_accuracy.ci,0.317 to 0.507,metrics_B_3class.json
+R3.meta.qwk,0.175,metrics_B_3class.json
+R3.meta.qwk.ci,−0.033 to 0.380,metrics_B_3class.json
+R3.meta_lr.macro_auroc,0.565,metrics_B_3class.json
+R3.meta_lr.macro_auroc.ci,0.464 to 0.658,metrics_B_3class.json
+R3.meta_lr.auroc_nodysplasia,0.644,metrics_B_3class.json
+R3.meta_lr.auroc_nodysplasia.ci,0.528 to 0.782,metrics_B_3class.json
+R3.meta_lr.auroc_dysplasia,0.447,metrics_B_3class.json
+R3.meta_lr.auroc_dysplasia.ci,0.277 to 0.612,metrics_B_3class.json
+R3.meta_lr.auroc_oscc,0.603,metrics_B_3class.json
+R3.meta_lr.auroc_oscc.ci,0.446 to 0.748,metrics_B_3class.json
+R3.meta_lr.balanced_accuracy,0.465,metrics_B_3class.json
+R3.meta_lr.balanced_accuracy.ci,0.367 to 0.576,metrics_B_3class.json
+R3.meta_lr.qwk,0.289,metrics_B_3class.json
+R3.meta_lr.qwk.ci,0.060 to 0.495,metrics_B_3class.json
+R3.meta_gb.macro_auroc,0.568,metrics_B_3class.json
+R3.meta_gb.macro_auroc.ci,0.475 to 0.675,metrics_B_3class.json
+R3.meta_gb.auroc_nodysplasia,0.629,metrics_B_3class.json
+R3.meta_gb.auroc_nodysplasia.ci,0.490 to 0.827,metrics_B_3class.json
+R3.meta_gb.auroc_dysplasia,0.488,metrics_B_3class.json
+R3.meta_gb.auroc_dysplasia.ci,0.334 to 0.642,metrics_B_3class.json
+R3.meta_gb.auroc_oscc,0.588,metrics_B_3class.json
+R3.meta_gb.auroc_oscc.ci,0.433 to 0.743,metrics_B_3class.json
+R3.meta_gb.balanced_accuracy,0.427,metrics_B_3class.json
+R3.meta_gb.balanced_accuracy.ci,0.340 to 0.527,metrics_B_3class.json
+R3.meta_gb.qwk,0.183,metrics_B_3class.json
+R3.meta_gb.qwk.ci,−0.022 to 0.390,metrics_B_3class.json
+R3.image.macro_auroc,0.838,metrics_B_3class.json
+R3.image.macro_auroc.ci,0.766 to 0.909,metrics_B_3class.json
+R3.image.auroc_nodysplasia,0.864,metrics_B_3class.json
+R3.image.auroc_nodysplasia.ci,0.765 to 0.944,metrics_B_3class.json
+R3.image.auroc_dysplasia,0.723,metrics_B_3class.json
+R3.image.auroc_dysplasia.ci,0.609 to 0.840,metrics_B_3class.json
+R3.image.auroc_oscc,0.926,metrics_B_3class.json
+R3.image.auroc_oscc.ci,0.847 to 0.989,metrics_B_3class.json
+R3.image.balanced_accuracy,0.664,metrics_B_3class.json
+R3.image.balanced_accuracy.ci,0.555 to 0.776,metrics_B_3class.json
+R3.image.qwk,0.725,metrics_B_3class.json
+R3.image.qwk.ci,0.606 to 0.825,metrics_B_3class.json
+R3.concat.macro_auroc,0.813,metrics_B_3class.json
+R3.concat.macro_auroc.ci,0.734 to 0.886,metrics_B_3class.json
+R3.concat.auroc_nodysplasia,0.841,metrics_B_3class.json
+R3.concat.auroc_nodysplasia.ci,0.737 to 0.934,metrics_B_3class.json
+R3.concat.auroc_dysplasia,0.692,metrics_B_3class.json
+R3.concat.auroc_dysplasia.ci,0.578 to 0.809,metrics_B_3class.json
+R3.concat.auroc_oscc,0.904,metrics_B_3class.json
+R3.concat.auroc_oscc.ci,0.806 to 0.982,metrics_B_3class.json
+R3.concat.balanced_accuracy,0.623,metrics_B_3class.json
+R3.concat.balanced_accuracy.ci,0.508 to 0.727,metrics_B_3class.json
+R3.concat.qwk,0.657,metrics_B_3class.json
+R3.concat.qwk.ci,0.505 to 0.772,metrics_B_3class.json
+R3.gated.macro_auroc,0.814,metrics_B_3class.json
+R3.gated.macro_auroc.ci,0.732 to 0.890,metrics_B_3class.json
+R3.gated.auroc_nodysplasia,0.827,metrics_B_3class.json
+R3.gated.auroc_nodysplasia.ci,0.718 to 0.930,metrics_B_3class.json
+R3.gated.auroc_dysplasia,0.704,metrics_B_3class.json
+R3.gated.auroc_dysplasia.ci,0.587 to 0.816,metrics_B_3class.json
+R3.gated.auroc_oscc,0.911,metrics_B_3class.json
+R3.gated.auroc_oscc.ci,0.818 to 0.985,metrics_B_3class.json
+R3.gated.balanced_accuracy,0.646,metrics_B_3class.json
+R3.gated.balanced_accuracy.ci,0.530 to 0.751,metrics_B_3class.json
+R3.gated.qwk,0.707,metrics_B_3class.json
+R3.gated.qwk.ci,0.579 to 0.804,metrics_B_3class.json
+R3.cross.macro_auroc,0.794,metrics_B_3class.json
+R3.cross.macro_auroc.ci,0.709 to 0.875,metrics_B_3class.json
+R3.cross.auroc_nodysplasia,0.806,metrics_B_3class.json
+R3.cross.auroc_nodysplasia.ci,0.689 to 0.927,metrics_B_3class.json
+R3.cross.auroc_dysplasia,0.681,metrics_B_3class.json
+R3.cross.auroc_dysplasia.ci,0.563 to 0.795,metrics_B_3class.json
+R3.cross.auroc_oscc,0.896,metrics_B_3class.json
+R3.cross.auroc_oscc.ci,0.788 to 0.978,metrics_B_3class.json
+R3.cross.balanced_accuracy,0.590,metrics_B_3class.json
+R3.cross.balanced_accuracy.ci,0.470 to 0.699,metrics_B_3class.json
+R3.cross.qwk,0.640,metrics_B_3class.json
+R3.cross.qwk.ci,0.488 to 0.755,metrics_B_3class.json
+R3.late.macro_auroc,0.827,metrics_B_3class.json
+R3.late.macro_auroc.ci,0.753 to 0.897,metrics_B_3class.json
+R3.late.auroc_nodysplasia,0.864,metrics_B_3class.json
+R3.late.auroc_nodysplasia.ci,0.775 to 0.942,metrics_B_3class.json
+R3.late.auroc_dysplasia,0.705,metrics_B_3class.json
+R3.late.auroc_dysplasia.ci,0.588 to 0.822,metrics_B_3class.json
+R3.late.auroc_oscc,0.912,metrics_B_3class.json
+R3.late.auroc_oscc.ci,0.818 to 0.984,metrics_B_3class.json
+R3.late.balanced_accuracy,0.650,metrics_B_3class.json
+R3.late.balanced_accuracy.ci,0.538 to 0.743,metrics_B_3class.json
+R3.late.qwk,0.697,metrics_B_3class.json
+R3.late.qwk.ci,0.545 to 0.802,metrics_B_3class.json
+R3.concat.d,−0.025,metrics_B_3class.json
+R3.concat.dci,−0.062 to +0.008,metrics_B_3class.json
+R3.concat.p,= 0.145,metrics_B_3class.json
+R3.concat.ph,= 0.540,metrics_B_3class.json
+R3.gated.d,−0.024,metrics_B_3class.json
+R3.gated.dci,−0.058 to +0.010,metrics_B_3class.json
+R3.gated.p,= 0.159,metrics_B_3class.json
+R3.gated.ph,= 0.540,metrics_B_3class.json
+R3.cross.d,−0.044,metrics_B_3class.json
+R3.cross.dci,−0.098 to +0.012,metrics_B_3class.json
+R3.cross.p,= 0.135,metrics_B_3class.json
+R3.cross.ph,= 0.540,metrics_B_3class.json
+R3.late.d,−0.011,metrics_B_3class.json
+R3.late.dci,−0.055 to +0.033,metrics_B_3class.json
+R3.late.p,= 0.647,metrics_B_3class.json
+R3.late.ph,= 0.647,metrics_B_3class.json
+title,Adding patient metadata to images gives little or no gain in oral lesion classification across two public cohorts,text

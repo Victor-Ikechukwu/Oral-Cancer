@@ -1,0 +1,7 @@
+convnext 381 s
+swinv2 706 s
+effnetv2 1029 s
+resnet50 1366 s
+densenet121 1708 s
+biomedclip 2041 s
+B_tier2 finished 2048 s {'swinv2': 6, 'effnetv2': 2, 'convnext': 4, 'densenet121': 10, 'resnet50': 25, 'biomedclip': 3}

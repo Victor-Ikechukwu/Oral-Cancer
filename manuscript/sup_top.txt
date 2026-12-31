@@ -1,0 +1,19 @@
+TITLE|{{title}}
+**Supplementary Information**
+Sharaf Hani^1,*^ and <<Name of guide>>^1^
+^1^ <<Department>>, University of Mysore, Mysuru, India
+^*^ Corresponding author: <<name and e-mail to be confirmed>>
+# Supplementary Note 1. Choice of datasets
+We looked for public datasets that provide clinical photographs, histopathology images and metadata for the same patients. None of those we found does (Supplementary Table {T:data}). We therefore analysed the two openly licensed datasets that pair one image modality with patient metadata, and kept them separate.
+TABLE|data|data|Public oral lesion datasets considered.|Contents are taken from the publications cited and from the dataset records. OPMD, oral potentially malignant disorder; OSCC, oral squamous cell carcinoma.
+# Supplementary Note 2. Construction of the SMART-OM cohort
+Supplementary Table {T:flow} gives the number of photographs removed at each step. The five patients who could not be linked had identification numbers that matched either no metadata row or more than one. Twelve patients had at least one photograph that had been placed in two class folders. They stay in the main analysis with the more severe label and are removed in a sensitivity analysis.
+TABLE|flow|flow|Selection of photographs for Study A.|The final cohort contains 325 patients. The photographs comprise {{flow.normal}} labelled normal, {{flow.variation}} labelled variation from normal and {{flow.opmd}} labelled OPMD.
+# Supplementary Note 3. Metadata and diagnosis
+Supplementary Tables {T:orA} and {T:orB} give the univariable association of each metadata variable with the diagnosis. These values describe the cohorts and are not causal estimates. In SMART-OM the association with habits is very strong. Examiners may have known the patient's habits when they made the clinical diagnosis, which would favour any model that uses metadata.
+TABLE|or_A|orA|Metadata variables in Study A by diagnosis (positive: OPMD, 64 patients; negative: no OPMD, 261 patients).|Values are number/number recorded (%) or mean ± standard deviation. Odds ratios use a correction of 0.5 per cell. P values are two-sided, from Fisher's exact test or the Mann-Whitney U test, and are not adjusted for multiple testing.
+TABLE|or_B|orB|Metadata variables in Study B by diagnosis (positive: OSCC, 29 lesions; negative: leukoplakia, 48 lesions).|Notes as for Supplementary Table {T:orA}. Lesions from the same patient are treated as independent here. Lesion site and size belong to tier 2 and were not used in the primary analysis.
+# Supplementary Note 4. Training settings
+Supplementary Table {T:hyper} lists the settings. All were fixed before training except the encoder and the number of epochs, which were chosen by inner cross-validation.
+TABLE|hyper|hyper|Settings of the image and fusion networks.|PCA, principal component analysis.
+TABLE|ep_A|epA|Number of training epochs chosen in the 25 outer folds of Study A.|Counts of outer folds.

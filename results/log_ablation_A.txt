@@ -1,0 +1,27 @@
+{'demographics': ['age', 'male'], 'habits': ['smoking', 'smoking_years', 'chewing', 'chewing_years', 'arecanut', 'arecanut_years', 'alcohol', 'alcohol_years', 'any_habit'], 'comorbidity': ['diabetes', 'hypertension']}
+A image|mean pooling AUROC 0.8901 18 s
+A image|max pooling AUROC 0.8979 8 s
+A image|PCA 16 AUROC 0.8836 15 s
+A image|PCA 32 AUROC 0.8891 16 s
+A image|PCA 128 AUROC 0.8809 27 s
+A image|no view indicator AUROC 0.8995 20 s
+A gated|mean pooling AUROC 0.9298 15 s
+A gated|max pooling AUROC 0.9258 10 s
+A gated|PCA 16 AUROC 0.9135 17 s
+A gated|PCA 32 AUROC 0.9146 18 s
+A gated|PCA 128 AUROC 0.927 29 s
+A gated|no view indicator AUROC 0.9297 22 s
+A published|metanet AUROC 0.9331 23 s
+A published|daft AUROC 0.9298 23 s
+A published|pathomic AUROC 0.9324 18 s
+A gated|only demographics AUROC 0.9059 15 s
+A gated|without demographics AUROC 0.9256 15 s
+A meta|only demographics AUROC 0.7001 13 s
+A gated|only habits AUROC 0.9281 20 s
+A gated|without habits AUROC 0.903 30 s
+A meta|only habits AUROC 0.8038 7 s
+A gated|only comorbidity AUROC 0.8936 15 s
+A gated|without comorbidity AUROC 0.9312 25 s
+A meta|only comorbidity AUROC 0.3263 9 s
+{'demographics': ['age', 'male'], 'habits': ['smoking', 'smoking_years', 'chewing', 'chewing_years', 'arecanut', 'arecanut_years', 'alcohol', 'alcohol_years', 'any_habit'], 'comorbidity': ['diabetes', 'hypertension']}
+A published|metablock AUROC 0.8949 32 s

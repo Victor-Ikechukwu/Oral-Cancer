@@ -1,0 +1,30 @@
+trained, dropout False
+trained, dropout True
+A joint|full {'auroc': 0.925, 'ci': [0.892, 0.955]}
+A joint|no_metadata {'auroc': 0.892, 'ci': [0.849, 0.933]}
+A joint|no_images {'auroc': 0.816, 'ci': [0.752, 0.876]}
+A separate|full {'auroc': 0.922, 'ci': [0.887, 0.953]}
+A separate|no_metadata {'auroc': 0.88, 'ci': [0.835, 0.925]}
+A separate|no_images {'auroc': 0.814, 'ci': [0.749, 0.876]}
+A joint_dropout|full {'auroc': 0.919, 'ci': [0.881, 0.954]}
+A joint_dropout|no_metadata {'auroc': 0.897, 'ci': [0.851, 0.938]}
+A joint_dropout|no_images {'auroc': 0.834, 'ci': [0.772, 0.888]}
+A separate_dropout|full {'auroc': 0.917, 'ci': [0.879, 0.952]}
+A separate_dropout|no_metadata {'auroc': 0.894, 'ci': [0.848, 0.936]}
+A separate_dropout|no_images {'auroc': 0.822, 'ci': [0.756, 0.88]}
+A joint_minus_separate {'delta': 0.003, 'ci': [-0.003, 0.01], 'p': 0.299}
+A joint_minus_separate_dropout {'delta': 0.002, 'ci': [-0.006, 0.01], 'p': 0.592}
+B joint|full {'auroc': 0.905, 'ci': [0.823, 0.976]}
+B joint|no_metadata {'auroc': 0.92, 'ci': [0.841, 0.984]}
+B joint|no_images {'auroc': 0.555, 'ci': [0.388, 0.716]}
+B separate|full {'auroc': 0.904, 'ci': [0.821, 0.975]}
+B separate|no_metadata {'auroc': 0.917, 'ci': [0.843, 0.978]}
+B separate|no_images {'auroc': 0.43, 'ci': [0.294, 0.582]}
+B joint_dropout|full {'auroc': 0.886, 'ci': [0.792, 0.961]}
+B joint_dropout|no_metadata {'auroc': 0.932, 'ci': [0.865, 0.983]}
+B joint_dropout|no_images {'auroc': 0.564, 'ci': [0.409, 0.72]}
+B separate_dropout|full {'auroc': 0.853, 'ci': [0.745, 0.948]}
+B separate_dropout|no_metadata {'auroc': 0.921, 'ci': [0.849, 0.978]}
+B separate_dropout|no_images {'auroc': 0.57, 'ci': [0.412, 0.728]}
+B joint_minus_separate {'delta': 0.001, 'ci': [-0.012, 0.014], 'p': 0.884}
+B joint_minus_separate_dropout {'delta': 0.032, 'ci': [0.005, 0.069], 'p': 0.013}

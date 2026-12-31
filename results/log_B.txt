@@ -1,0 +1,7 @@
+convnext 524 s
+swinv2 752 s
+effnetv2 987 s
+resnet50 1343 s
+densenet121 1660 s
+biomedclip 1988 s
+B finished 1995 s {'densenet121': 10, 'swinv2': 6, 'convnext': 4, 'biomedclip': 3, 'effnetv2': 2, 'resnet50': 25}

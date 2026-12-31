@@ -1,0 +1,15 @@
+"""Tables of text (settings, datasets, protocol changes) for the Supplementary Information."""
+T = {}
+T['hyper'] = dict(head=['Setting', 'Value'], left=True, w=[6, 10], rows=[['Encoder weights', 'Fixed (no fine-tuning)'], ['Candidate encoders', 'ConvNeXt-Tiny, Swin V2-Tiny, EfficientNetV2-S, ResNet-50, DenseNet-121, BiomedCLIP'], ['Image feature reduction', 'Standardisation, then 64 principal components, fitted on training cases'], ['Hidden units', '48 (attention: 24)'], ['Dropout', '0.4 (0.2 on image inputs)'], ['Loss', 'Class-weighted cross-entropy, label smoothing 0.05'], ['Optimiser', 'AdamW, learning rate 0.002, weight decay 0.05'], ['Batch size', '64 patients or lesions'], ['Epochs', '40, 80, 120 or 160, chosen by inner cross-validation'], ['Random starts per model', '2, predictions averaged'], ['Outer validation', 'Five folds; 5 repeats in Study A, 10 in Study B'], ['Inner validation', 'Three folds'], ['Metadata logistic regression', 'Penalty C = 0.3, balanced class weights'], ['Metadata gradient boosting', '60 trees, depth 3, learning rate 0.05, balanced class weights'], ['Late fusion', 'Logistic regression (C = 1) on inner-fold log-odds of the image and metadata models']])
+T['data'] = dict(head=['Dataset', 'Photographs', 'Histology', 'Patient metadata', 'Access when checked (December 2026)', 'Decision'], left=True, size=8, w=[3.6, 2, 2, 2.4, 3.2, 3.4], rows=[
+ ['SMART-OM [@smartom]', 'Yes', 'No', 'Yes', 'Open, CC BY 4.0', 'Used in Study A'],
+ ['NDB-UFES [@ndb]', 'No', 'Yes', 'Yes', 'Open, CC BY 4.0', 'Used in Study B'],
+ ['Sri Lankan oral cavity images [@piya]', 'Yes', 'No', 'Yes', 'On request', 'Not used; suitable for external validation'],
+ ['MeMoSA [@memosa]', 'Yes', 'No', 'Not confirmed', 'On request, with a data use agreement', 'Not used'],
+ ['Multi-OSCC [@multiosc]', 'No', 'Yes', 'Yes', 'Open', 'Not used; every patient has cancer']])
+T['dev'] = dict(head=['Item', 'Plan', 'What was done', 'Reason and timing'], left=True, size=8, w=[2.8, 4, 4.6, 5.2], rows=[
+ ['Positive class, Study A', 'OPMD or oral cancer', 'OPMD only', 'The 20 cancer photographs carry no patient identifier or metadata. Changed before any model was trained.'],
+ ['Sensitivity analysis 1', 'Drop images with conflicting labels', 'Exclude the 12 patients who have such images', 'Dropping only the images turned 10 patients with OPMD into negatives. Changed after the main Study A result and before this analysis was run.'],
+ ['Shortcut baselines, Study A', 'Recruitment site and camera model', 'Views available and anatomical site also tested', 'Added after the main Study A result.'],
+ ['Shortcut baselines, Study B', 'None', 'Image count and colour statistics tested', 'Added after the main Study B result.'],
+ ['Comparator, Study C', 'Same network trained on each cohort alone', 'Lesions repeated equally often in the shared and separate models', 'Without this, the shared model would have seen each lesion more often. Changed after a one-epoch technical test and before the full run.']])
